@@ -97,11 +97,10 @@ Check speaker notes and annotations before sharing. Recipients only need a moder
 
 | System | Download | Release notes |
 | --- | --- | --- |
-| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 10.3 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.82/Simple-Shuyue-0.3.1-build82-Apple-Silicon.dmg) | [Build 82](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.3.1-rc.82) |
-| Windows 10 or 11, x64 | [**Installer** · 115.2 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Simple-Shuyue-0.3.1-Windows-x64-Setup.exe) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.1-beta.1) |
-| Windows 10 or 11, x64 | [**Portable ZIP** · 115.8 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Simple-Shuyue-0.3.1-Windows-x64-Preview.zip) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.1-beta.1) |
+| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 6.23 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/Simple-Shuyue-0.3.1-build83-Apple-Silicon.dmg) | [Build 83](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.3.1-rc.83) |
+| Windows 10 or 11, x64 | [**Light installer** · 3.92 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.5/Simple-Shuyue-0.3.1-Windows-x64-Light-Setup.exe) | [Beta 5](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.1-beta.5) |
 
-### Mac build 82
+### Mac build 83
 
 The visual editor, source editor, and split view share a text outline with slide numbers, titles, and indented vertical slides. Use **⌘F** to find text or formulas and **⌥⌘F** to replace them. Edit table cells in place, add a picture with **Insert → Image**, or choose your buttons in **Settings → Toolbar**.
 
@@ -111,7 +110,7 @@ Choose **Settings → Preferences → Appearance** to follow macOS or select a l
 
 **Mac.** Open the DMG, drag Simple Shuyue to Applications, eject the disk image, and launch the app. A fresh installation downloads about 64 MB of components. Upgrades reuse verified components. This build is ad hoc signed and has not been notarized by Apple. macOS may block it.
 
-**Windows.** Run the installer, or extract the entire portable ZIP into a new folder and open `Windows-x64\SimpleShuyue.exe`. Both packages require [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). The first launch downloads about 23 MB of components. The app is unsigned and Windows may show a warning.
+**Windows.** Close the app and run the unsigned light installer. It downloads missing .NET 8 Desktop x64, WebView2 and Deno components. First launch may download another 23 MB for Pandoc and TikZJax. Windows 10 and 11 manual testing is pending.
 
 **Switch to English.** If the Mac app opens in Chinese, press **⌘,** (Command and comma) to open Settings. Under **界面语言** (Interface Language), choose **English** and click **保存设置** (Save Settings). This leaves the language of the deck unchanged.
 
@@ -121,8 +120,8 @@ Both apps verify components downloaded from npm. Once setup finishes, you can ed
 
 ## AI skill, source, and checksums
 
-- **Mac build 82** · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.82/shuyue-qmd-Mac-0.3.1.zip) · [SHA-256 checksums](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.82/SHA256SUMS). The DMG includes the matching source and build scripts in `Shuyue-0.3.1-build82-source.zip`.
-- **Windows Beta 1** · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.63/shuyue-qmd-Mac-0.3.1.zip) · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Shuyue-0.3.1-build63-source.zip) · [SHA-256 checksums](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/SHA256SUMS). The skill is shared with Mac build 63. It retains its original filename and has a [separate checksum](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.63/SHA256SUMS).
+- **Mac build 83** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/Shuyue-Mac-0.3.1-build83-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/shuyue-qmd-Mac-0.3.1-build83.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/SHA256SUMS)
+- **Windows Beta 5** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.5/Shuyue-Windows-0.3.1-beta.5-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/shuyue-qmd-Mac-0.3.1-build83.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.5/SHA256SUMS)
 
 This is the official download repository. GitHub’s automatic **Source code** archives for this repository contain the download pages, release records, and license notices. For the application source, use the archives listed above. Original work is licensed under GPL-3.0-or-later.
 

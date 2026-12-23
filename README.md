@@ -129,11 +129,10 @@ AI 生成的课件仍然是普通的 QMD 文件，可以在术曰中继续进行
 
 | 电脑 | 直接下载 | 版本说明 |
 |---|---|---|
-| Apple 芯片 Mac · macOS 15 或更高版本 | [**Mac 安装镜像** · 10.3 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.82/Simple-Shuyue-0.3.1-build82-Apple-Silicon.dmg) | [构建 82](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.3.1-rc.82) |
-| Windows 10 / 11 x64 | [**安装包** · 115.2 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Simple-Shuyue-0.3.1-Windows-x64-Setup.exe) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.1-beta.1) |
-| Windows 10 / 11 x64 | [**便携 ZIP** · 115.8 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Simple-Shuyue-0.3.1-Windows-x64-Preview.zip) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.1-beta.1) |
+| Apple 芯片 Mac · macOS 15 或更高版本 | [**Mac 安装镜像** · 6.23 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/Simple-Shuyue-0.3.1-build83-Apple-Silicon.dmg) | [构建 83](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.3.1-rc.83) |
+| Windows 10 / 11 x64 | [**轻量安装包** · 3.92 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.5/Simple-Shuyue-0.3.1-Windows-x64-Light-Setup.exe) | [Beta 5](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.1-beta.5) |
 
-### Mac 构建 82
+### Mac 构建 83
 
 可视化、源码和分屏共用文字大纲。按 **⌘F** 查找正文或公式，按 **⌥⌘F** 查找与替换。表格可直接编辑单元格。在「插入 → 图片」添加图片，在「设置 → 工具栏」选择常用按钮或恢复默认方案。
 
@@ -142,7 +141,7 @@ AI 生成的课件仍然是普通的 QMD 文件，可以在术曰中继续进行
 ## 首次使用
 
 - **Mac**　打开 DMG，把 Simple Shuyue 拖到「应用程序」，推出镜像后启动。全新安装需联网下载约 64 MB 的运行组件，升级时会复用已通过校验的组件。应用使用临时签名，未经 Apple 公证，macOS 可能阻止打开。
-- **Windows**　安装版和便携版任选一种。运行安装包，或将便携 ZIP 完整解压到新文件夹后打开 `Windows-x64\SimpleShuyue.exe`。两版均需 [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)，首次启动下载约 23 MB 的编译组件。应用尚未签名，Windows 可能显示安全提示。
+- **Windows**　退出术曰，运行轻量安装包。安装程序会按需下载 .NET 8 桌面运行库 x64、WebView2 和 Deno。首次启动按需下载约 23 MB 的 Pandoc 和 TikZJax 组件。安装包尚未签名，Windows 10 和 11 实机人工验收待完成。
 
 两端均从 npm 获取组件并校验，完成后可离线编辑、编译和演示本地课件。使用在线视频仍需联网。打开「设置」可导出 AI 创作技能或手动检查更新。仍在使用 0.3.0 的用户可以从本页下载新版。
 
@@ -150,8 +149,8 @@ AI 生成的课件仍然是普通的 QMD 文件，可以在术曰中继续进行
 
 ## 配套文件
 
-- **Mac 构建 82**　[AI 创作技能与课件示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.82/shuyue-qmd-Mac-0.3.1.zip) · [校验清单](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.82/SHA256SUMS)。对应的应用源码和构建脚本在 DMG 内的 `Shuyue-0.3.1-build82-source.zip` 中。
-- **Windows Beta 1**　[AI 创作技能与课件示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.63/shuyue-qmd-Mac-0.3.1.zip) · [应用源码与构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Shuyue-0.3.1-build63-source.zip) · [校验清单](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/SHA256SUMS)。技能包与 Mac 构建 63 共用，沿用原文件名，见[技能包校验清单](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.63/SHA256SUMS)。
+- **Mac 构建 83** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/Shuyue-Mac-0.3.1-build83-source.zip) · [AI 技能和示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/shuyue-qmd-Mac-0.3.1-build83.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/SHA256SUMS)
+- **Windows Beta 5** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.5/Shuyue-Windows-0.3.1-beta.5-source.zip) · [AI 技能和示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/shuyue-qmd-Mac-0.3.1-build83.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.5/SHA256SUMS)
 
 这里是术曰的官方下载中心。GitHub 自动生成的 “Source code” 压缩包只含本站说明、版本记录和许可文件。请从上方链接获取应用及对应源码。原创程序采用 GPL-3.0-or-later。
 
