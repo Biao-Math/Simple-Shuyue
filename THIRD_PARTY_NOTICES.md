@@ -1,9 +1,9 @@
 # 术曰 0.3.1 的第三方组件
 
-适用于 Mac 构建 63、82 与 Windows x64 Beta 1。两端发行包均附对应桌面源码和构建脚本。原创程序、文档和技能按 GPL-3.0-or-later 提供，第三方组件保留各自的许可与版权声明。完整清单见随包源码根目录的 THIRD_PARTY_NOTICES.md。
+Mac 构建 83 和 Windows Beta 5 的对应源码与构建脚本见各自发布页的独立附件。原创程序、文档和技能按 GPL-3.0-or-later 提供，第三方组件保留各自的许可与版权声明。完整清单见随包源码根目录的 THIRD_PARTY_NOTICES.md。
 
-- 两端共用 [Deno 2.9.9](https://github.com/denoland/deno/tree/v2.9.9)（MIT）。Windows 自带 Deno，Mac 首次启动获取 Deno。
-- Windows 附带 .NET 8 桌面运行库及 WebView2 SDK 1.0.3650.58，相关许可和声明见安装目录 Notices。安装程序使用 [NSIS](https://nsis.sourceforge.io/License)。需另有 Microsoft Edge WebView2 Runtime。
+- 两端共用 [Deno 2.9.9](https://github.com/denoland/deno/tree/v2.9.9)（MIT）。Windows Beta 5 按需下载 Deno，Mac 首次启动获取 Deno。
+- Windows Beta 5 按需安装 .NET 8 桌面运行库和 WebView2 Runtime，附带 WebView2 SDK 1.0.3650.58，相关许可和声明见安装目录 Notices。安装程序使用 [NSIS](https://nsis.sourceforge.io/License)。
 - 首次启动从 npm 获取 pandoc-wasm 1.2.0 和 @planktimerr/tikzjax 1.0.7，校验后在本地准备编译组件。Pandoc、TikZJax 和字体的许可副本位于随包源码的 licenses 目录。
 - 编辑器、Reveal.js、MathJax、Vizzy、Ink、语法高亮与 WASI 等组件的许可随源码保留。
 
