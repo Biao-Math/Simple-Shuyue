@@ -93,14 +93,18 @@ Check speaker notes and annotations before sharing. Recipients only need a moder
 
 ## Downloads
 
-**Simple Shuyue 0.3.1 is a prerelease.** Back up your current app and decks before trying it. Mac and Windows builds are released independently.
+**Simple Shuyue 0.3.2 is a prerelease.** Back up your current app and decks before trying it. Mac and Windows builds are released independently.
 
 | System | Download | Release notes |
 | --- | --- | --- |
-| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 6.23 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/Simple-Shuyue-0.3.1-build83-Apple-Silicon.dmg) | [Build 83](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.3.1-rc.83) |
-| Windows 10 or 11, x64 | [**Light installer** · 3.92 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.5/Simple-Shuyue-0.3.1-Windows-x64-Light-Setup.exe) | [Beta 5](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.1-beta.5) |
+| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 6.23 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/Simple-Shuyue-0.3.2-build85-Apple-Silicon.dmg) | [Build 85](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.3.2-rc.85) |
+| Windows 10 or 11, x64 | [**Light installer** · 3.92 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.2-beta.1/Simple-Shuyue-0.3.2-Windows-x64-Light-Setup.exe) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.2-beta.1) |
 
-### Mac build 83
+### Writing sheets in 0.3.2
+
+Select 1, 2 or 3 at the lower left during a presentation. Each slide remembers its selected sheet until you reopen the deck. Annotation exports include all three sheets. Recompile older decks to enable switching.
+
+### Mac build 85
 
 The visual editor, source editor, and split view share a text outline with slide numbers, titles, and indented vertical slides. Use **⌘F** to find text or formulas and **⌥⌘F** to replace them. Edit table cells in place, add a picture with **Insert → Image**, or choose your buttons in **Settings → Toolbar**.
 
@@ -120,8 +124,8 @@ Both apps verify components downloaded from npm. Once setup finishes, you can ed
 
 ## AI skill, source, and checksums
 
-- **Mac build 83** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/Shuyue-Mac-0.3.1-build83-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/shuyue-qmd-Mac-0.3.1-build83.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/SHA256SUMS)
-- **Windows Beta 5** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.5/Shuyue-Windows-0.3.1-beta.5-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.83/shuyue-qmd-Mac-0.3.1-build83.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.5/SHA256SUMS)
+- **Mac build 85** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/Shuyue-Mac-0.3.2-build85-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/shuyue-qmd-Mac-0.3.2-build85.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/SHA256SUMS)
+- **Windows Beta 1** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.2-beta.1/Shuyue-Windows-0.3.2-beta.1-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/shuyue-qmd-Mac-0.3.2-build85.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.2-beta.1/SHA256SUMS)
 
 This is the official download repository. GitHub’s automatic **Source code** archives for this repository contain the download pages, release records, and license notices. For the application source, use the archives listed above. Original work is licensed under GPL-3.0-or-later.
 
