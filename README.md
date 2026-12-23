@@ -1,10 +1,10 @@
 # 术曰 · Simple Shuyue
 
+[English](README.en.md) · [下载安装包](#下载安装包) · [首次使用](#首次使用) · [配套文件](#配套文件)
+
 术曰是一款面向数学教学和学术报告的可视化课件编辑器。
 
 它以 Markdown 和 LaTeX 为基础，将数学写作、公式排版、交互图形和幻灯片演示结合在一起，提供一个可以在本地运行的数学课件创作环境。
-
-[下载安装包](#下载安装包) · [首次使用](#首次使用) · [配套文件](#配套文件)
 
 ## 基本理念
 
@@ -125,25 +125,34 @@ AI 生成的课件仍然是普通的 QMD 文件，可以在术曰中继续进行
 
 ## 下载安装包
 
-**0.3.1 预发布版**支持在编辑画布上查看静态背景，互动组件可使用透明背景和课件主题色。打开「设置」可以导出 AI 创作技能，也可以手动检查更新。
+**0.3.1 预发布版**的 Mac 和 Windows 安装包分别更新。试用前请备份现有应用和课件。
 
 | 电脑 | 直接下载 | 版本说明 |
 |---|---|---|
-| Apple 芯片 Mac · macOS 15 或更高版本 | [**Mac 安装镜像** · 10.2 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.63/Simple-Shuyue-0.3.1-build63-Apple-Silicon.dmg) | [构建 63](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.3.1-rc.63) |
+| Apple 芯片 Mac · macOS 15 或更高版本 | [**Mac 安装镜像** · 10.3 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.82/Simple-Shuyue-0.3.1-build82-Apple-Silicon.dmg) | [构建 82](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.3.1-rc.82) |
 | Windows 10 / 11 x64 | [**安装包** · 115.2 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Simple-Shuyue-0.3.1-Windows-x64-Setup.exe) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.1-beta.1) |
 | Windows 10 / 11 x64 | [**便携 ZIP** · 115.8 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Simple-Shuyue-0.3.1-Windows-x64-Preview.zip) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.1-beta.1) |
 
+### Mac 构建 82
+
+可视化、源码和分屏共用文字大纲。按 **⌘F** 查找正文或公式，按 **⌥⌘F** 查找与替换。表格可直接编辑单元格。在「插入 → 图片」添加图片，在「设置 → 工具栏」选择常用按钮或恢复默认方案。
+
+「设置 → 偏好设置 → 外观」提供跟随系统、浅色和深色。编辑纸面保持浅色，分屏预览和放映显示课件原有的配色和背景。
+
 ## 首次使用
 
-- **Mac**　打开 DMG，把 Simple Shuyue 拖到「应用程序」，启动后确认下载约 64 MB 的运行组件。应用使用临时签名，未经 Apple 公证，macOS 可能阻止打开。
+- **Mac**　打开 DMG，把 Simple Shuyue 拖到「应用程序」，推出镜像后启动。全新安装需联网下载约 64 MB 的运行组件，升级时会复用已通过校验的组件。应用使用临时签名，未经 Apple 公证，macOS 可能阻止打开。
 - **Windows**　安装版和便携版任选一种。运行安装包，或将便携 ZIP 完整解压到新文件夹后打开 `Windows-x64\SimpleShuyue.exe`。两版均需 [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)，首次启动下载约 23 MB 的编译组件。应用尚未签名，Windows 可能显示安全提示。
 
-**首次启动需要联网。** 两端均从 npm 获取组件并校验，完成后可离线编辑、编译和演示本地课件。使用在线视频仍需联网。建议先备份原有版本和课件，用副本试用。已安装 0.3.0 的用户可从本页手动下载新版。
+两端均从 npm 获取组件并校验，完成后可离线编辑、编译和演示本地课件。使用在线视频仍需联网。打开「设置」可导出 AI 创作技能或手动检查更新。仍在使用 0.3.0 的用户可以从本页下载新版。
+
+**试用内置示例。** 打开 `index.qmd` 并另存为副本。预览第二页，拖动滑块改变直线的斜率，再用左右方向键切换演示步骤，观察图形和文字如何同步变化。
 
 ## 配套文件
 
-- [AI 创作技能与课件示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.63/shuyue-qmd-Mac-0.3.1.zip)适用于 Mac 和 Windows，也可从应用设置导出。
-- [0.3.1 桌面源码与构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Shuyue-0.3.1-build63-source.zip)同时适用于两个平台。安装包内也附有对应源码。原创程序采用 GPL-3.0-or-later。
-- [Mac 校验清单](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.63/SHA256SUMS) · [Windows 与源码校验清单](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/SHA256SUMS) · [全部版本](https://github.com/Biao-Math/Simple-Shuyue/releases) · [第三方组件与许可](https://github.com/Biao-Math/Simple-Shuyue/blob/main/THIRD_PARTY_NOTICES.md)
+- **Mac 构建 82**　[AI 创作技能与课件示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.82/shuyue-qmd-Mac-0.3.1.zip) · [校验清单](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.82/SHA256SUMS)。对应的应用源码和构建脚本在 DMG 内的 `Shuyue-0.3.1-build82-source.zip` 中。
+- **Windows Beta 1**　[AI 创作技能与课件示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.63/shuyue-qmd-Mac-0.3.1.zip) · [应用源码与构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/Shuyue-0.3.1-build63-source.zip) · [校验清单](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.1-beta.1/SHA256SUMS)。技能包与 Mac 构建 63 共用，沿用原文件名，见[技能包校验清单](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.1-rc.63/SHA256SUMS)。
 
-这里是术曰的官方下载中心。GitHub 自动生成的 “Source code” 压缩包只含本站说明、版本记录和许可文件。请从上方链接获取应用和桌面源码。
+这里是术曰的官方下载中心。GitHub 自动生成的 “Source code” 压缩包只含本站说明、版本记录和许可文件。请从上方链接获取应用及对应源码。原创程序采用 GPL-3.0-or-later。
+
+[全部版本](https://github.com/Biao-Math/Simple-Shuyue/releases) · [第三方组件与许可](THIRD_PARTY_NOTICES.md)
