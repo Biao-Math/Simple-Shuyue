@@ -1,3 +1,14 @@
+# 术曰 0.4.0 的第三方组件
+
+[Mac 构建 112](releases/mac-v0.4.0-rc.112.md) 与 [Windows x64 Beta 1](releases/windows-v0.4.0-beta.1.md) 各自提供完整对应源码与构建脚本。原创程序、文档、技能和示例按 GPL-3.0-or-later 提供。各组件沿用原有的版权与许可，详细清单见对应源码中的 `THIRD_PARTY_NOTICES.md`。
+
+- 课件助手的消息列表使用 [Deep Chat 2.5.1](https://github.com/OvidijusParsiunas/deep-chat)，附有 [MIT 及依赖许可](licenses/Deep-Chat.txt)。Agent 由用户另行配置。
+- 文档设置使用 [yaml 2.9.1](https://github.com/eemeli/yaml) 的浏览器构建，附有 [ISC 许可](licenses/yaml.txt)。
+- 两端按需获取 [Deno 2.9.9](https://github.com/denoland/deno/tree/v2.9.9)、pandoc-wasm 1.2.0 和 @planktimerr/tikzjax 1.0.7。对应源码含 Deno、Pandoc、TikZJax 和字体的许可。
+- Windows 轻量安装包使用 [NSIS](https://nsis.sourceforge.io/License)。.NET 8 桌面运行库和 WebView2 Runtime 按需安装。WebView2 SDK 1.0.3650.58 的许可与通知见安装目录中的 `Notices`。
+
+---
+
 # 术曰 0.3.2 的第三方组件
 
 Mac 构建 85 和 Windows Beta 1 的对应源码与构建脚本见各自发布页的独立附件。原创程序、文档和技能按 GPL-3.0-or-later 提供，第三方组件保留各自的许可与版权声明。完整清单见随包源码根目录的 THIRD_PARTY_NOTICES.md。
