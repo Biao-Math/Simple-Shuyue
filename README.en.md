@@ -93,22 +93,20 @@ Check speaker notes and annotations before sharing. Recipients only need a moder
 
 ## Downloads
 
-**Simple Shuyue 0.3.2 is a prerelease.** Back up your current app and decks before trying it. Mac and Windows builds are released independently.
+**Simple Shuyue 0.4.0 is a prerelease.** Back up the app and your decks before trying Mac build 112 or Windows Beta 1.
 
-| System | Download | Release notes |
-| --- | --- | --- |
-| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 6.23 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/Simple-Shuyue-0.3.2-build85-Apple-Silicon.dmg) | [Build 85](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.3.2-rc.85) |
-| Windows 10 or 11, x64 | [**Light installer** · 3.92 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.2-beta.1/Simple-Shuyue-0.3.2-Windows-x64-Light-Setup.exe) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.3.2-beta.1) |
+| Computer | Installer | Corresponding source | Release notes |
+| --- | --- | --- | --- |
+| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 6.48 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/Simple-Shuyue-0.4.0-build112-Apple-Silicon.dmg) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/Shuyue-Mac-0.4.0-build112-source.zip) | [Build 112](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.0-rc.112) |
+| Windows 10 or 11, x64 | [**Light installer** · 4.26 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.0-beta.1/Simple-Shuyue-0.4.0-Windows-x64-Light-Setup.exe) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.0-beta.1/Shuyue-Windows-0.4.0-beta.1-source.zip) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.0-beta.1) |
 
-### Writing sheets in 0.3.2
+### New in 0.4.0
 
-Select 1, 2 or 3 at the lower left during a presentation. Each slide remembers its selected sheet until you reopen the deck. Annotation exports include all three sheets. Recompile older decks to enable switching.
+**Presentation Assistant** opens from the View menu. You can discuss a draft, check a formula or revise a slide. On Mac, connect a local ACP program. On Windows, connect a running local service. Check its permissions and data handling before use. It may send messages, excerpts and attachments to a remote model. Editing and presenting work without an assistant.
 
-### Mac build 85
+**Interface themes** change the editor and assistant together. Choose Default, Pine Ink, Mist, Cinnabar or Galaxy in General preferences. Press Esc to cancel or save to keep the change. The deck keeps its own colors. The Windows toolbar now groups Save, Preview and Assistant at the top right. Open or export files from the File menu.
 
-The visual editor, source editor, and split view share a text outline with slide numbers, titles, and indented vertical slides. Use **⌘F** to find text or formulas and **⌥⌘F** to replace them. Edit table cells in place, add a picture with **Insert → Image**, or choose your buttons in **Settings → Toolbar**.
-
-Choose **Settings → Preferences → Appearance** to follow macOS or select a light or dark interface. The editing page stays light. Split preview and presentation use the deck’s own colors and backgrounds.
+**Offline resource mapping** lets interactive components use a local directory of static assets. Mappings stay on the current computer. Check the resources before presenting on another device.
 
 ## First steps
 
@@ -120,12 +118,12 @@ Choose **Settings → Preferences → Appearance** to follow macOS or select a l
 
 **Try the included example.** The sample deck is in Chinese. Open `index.qmd` and save a copy. Preview slide two, drag the slider to change the slope of a line, and use the arrow keys to step forward and back. The graph and text change together.
 
-Both apps verify components downloaded from npm. Once setup finishes, you can edit, compile, and present local decks offline. Use **Check for updates** in Settings to find newer builds for your platform. If you use 0.3.0, download the new build from this page.
+Both apps verify components downloaded from npm. Once setup finishes, you can edit, compile, and present local decks offline. Use **Check for updates** in Settings to find newer builds for your platform. Existing QMD files, relative paths, slide IDs and annotations remain compatible. You can still present previously exported HTML.
 
 ## AI skill, source, and checksums
 
-- **Mac build 85** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/Shuyue-Mac-0.3.2-build85-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/shuyue-qmd-Mac-0.3.2-build85.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/SHA256SUMS)
-- **Windows Beta 1** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.2-beta.1/Shuyue-Windows-0.3.2-beta.1-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.3.2-rc.85/shuyue-qmd-Mac-0.3.2-build85.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.3.2-beta.1/SHA256SUMS)
+- **Mac build 112** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/Shuyue-Mac-0.4.0-build112-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/shuyue-qmd-Mac-0.4.0-build112.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/SHA256SUMS)
+- **Windows Beta 1** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.0-beta.1/Shuyue-Windows-0.4.0-beta.1-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/shuyue-qmd-Mac-0.4.0-build112.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.0-beta.1/SHA256SUMS)
 
 This is the official download repository. GitHub’s automatic **Source code** archives for this repository contain the download pages, release records, and license notices. For the application source, use the archives listed above. Original work is licensed under GPL-3.0-or-later.
 
