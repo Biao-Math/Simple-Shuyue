@@ -93,20 +93,22 @@ Check speaker notes and annotations before sharing. Recipients only need a moder
 
 ## Downloads
 
-**Simple Shuyue 0.4.0 is a prerelease.** Back up the app and your decks before trying Mac build 112 or Windows Beta 1.
+**Simple Shuyue 0.4.2 is a prerelease.** Back up the app and your decks before trying Mac build 151 or Windows Beta 1.
 
 | Computer | Installer | Corresponding source | Release notes |
 | --- | --- | --- | --- |
-| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 6.48 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/Simple-Shuyue-0.4.0-build112-Apple-Silicon.dmg) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/Shuyue-Mac-0.4.0-build112-source.zip) | [Build 112](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.0-rc.112) |
-| Windows 10 or 11, x64 | [**Light installer** · 4.26 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.0-beta.1/Simple-Shuyue-0.4.0-Windows-x64-Light-Setup.exe) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.0-beta.1/Shuyue-Windows-0.4.0-beta.1-source.zip) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.0-beta.1) |
+| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 14.41 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/Simple-Shuyue-0.4.2-build151-Apple-Silicon.dmg) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/Shuyue-Mac-0.4.2-build151-source.zip) | [Build 151](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.2-rc.151) |
+| Windows 10 or 11, x64 | [**Light installer** · 10.59 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.2-beta.1/Simple-Shuyue-0.4.2-Windows-x64-Light-Setup.exe) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.2-beta.1/Shuyue-Windows-0.4.2-beta.1-source.zip) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.2-beta.1) |
 
-### New in 0.4.0
+### What’s new in 0.4.2
 
-**Presentation Assistant** opens from the View menu. You can discuss a draft, check a formula or revise a slide. On Mac, connect a local ACP program. On Windows, connect a running local service. Check its permissions and data handling before use. It may send messages, excerpts and attachments to a remote model. Editing and presenting work without an assistant.
+- **Files and projects** Create, open or return to a project or a single file. Preview images and drag images or interactive widgets onto a slide.
+- **Editing and checks** Fold QMD, find and replace text, or search only in math. Open a warning in Split view to locate a missing or extra colon fence.
+- **Design and layout** Set heading sizes, a background and a subtitle across slides. Add borders and shading to blocks. Display equations match the body text by default and can be resized individually.
+- **Notes and references** Use Insert to add footnotes or endnotes, citations and a bibliography. Included slides keep their styles and vertical navigation.
+- **Assistant** Generate and try interactive 3D figures. Prepare the next message during a reply. After five minutes without progress, choose whether to keep waiting.
 
-**Interface themes** change the editor and assistant together. Choose Default, Pine Ink, Mist, Cinnabar or Galaxy in General preferences. Press Esc to cancel or save to keep the change. The deck keeps its own colors. The Windows toolbar now groups Save, Preview and Assistant at the top right. Open or export files from the File menu.
-
-**Offline resource mapping** lets interactive components use a local directory of static assets. Mappings stay on the current computer. Check the resources before presenting on another device.
+Mac can connect to local Codex and OpenCode programs. Windows connects to a running local OpenAI-compatible service or an ACP WebSocket endpoint. Check the selected provider before sending course material, as it may use a remote model.
 
 ## First steps
 
@@ -122,8 +124,8 @@ Both apps verify components downloaded from npm. Once setup finishes, you can ed
 
 ## AI skill, source, and checksums
 
-- **Mac build 112** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/Shuyue-Mac-0.4.0-build112-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/shuyue-qmd-Mac-0.4.0-build112.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/SHA256SUMS)
-- **Windows Beta 1** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.0-beta.1/Shuyue-Windows-0.4.0-beta.1-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.0-rc.112/shuyue-qmd-Mac-0.4.0-build112.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.0-beta.1/SHA256SUMS)
+- **Mac build 151** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/Shuyue-Mac-0.4.2-build151-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/shuyue-qmd-Mac-0.4.2-build151.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/SHA256SUMS)
+- **Windows Beta 1** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.2-beta.1/Shuyue-Windows-0.4.2-beta.1-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/shuyue-qmd-Mac-0.4.2-build151.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.2-beta.1/SHA256SUMS)
 
 This is the official download repository. GitHub’s automatic **Source code** archives for this repository contain the download pages, release records, and license notices. For the application source, use the archives listed above. Original work is licensed under GPL-3.0-or-later.
 
