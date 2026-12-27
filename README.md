@@ -125,20 +125,20 @@ AI 生成的课件仍然是普通的 QMD 文件，可以在术曰中继续进行
 
 ## 下载安装包
 
-**0.4.2 预发布版**同时提供 Mac 构建 151 和 Windows Beta 1。试用前请备份现有应用和课件。
+**0.4.3 预发布版**同时提供 Mac 构建 154 和 Windows Beta 1。试用前请备份现有应用和课件。
 
 | 电脑 | 安装包 | 对应源码 | 版本说明 |
 | --- | --- | --- | --- |
-| Apple 芯片 Mac · macOS 15 或更高版本 | [**Mac 安装镜像** · 14.41 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/Simple-Shuyue-0.4.2-build151-Apple-Silicon.dmg) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/Shuyue-Mac-0.4.2-build151-source.zip) | [构建 151](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.2-rc.151) |
-| Windows 10 / 11 x64 | [**轻量安装包** · 10.59 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.2-beta.1/Simple-Shuyue-0.4.2-Windows-x64-Light-Setup.exe) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.2-beta.1/Shuyue-Windows-0.4.2-beta.1-source.zip) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.2-beta.1) |
+| Apple 芯片 Mac · macOS 15 或更高版本 | [**Mac 安装镜像** · 19.15 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.3-rc.154/Simple-Shuyue-0.4.3-build154-Apple-Silicon.dmg) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.3-rc.154/Shuyue-Mac-0.4.3-build154-source.zip) | [构建 154](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.3-rc.154) |
+| Windows 10 / 11 x64 | [**轻量安装包** · 15.23 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.3-beta.1/Simple-Shuyue-0.4.3-Windows-x64-Light-Setup.exe) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.3-beta.1/Shuyue-Windows-0.4.3-beta.1-source.zip) | [Beta 1](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.3-beta.1) |
 
-### 0.4.2 更新要点
+### 0.4.3 更新要点
 
-- **文件与项目** 新建、打开和最近使用都区分项目和文件。可以预览图片，拖入图片或互动组件。
-- **编辑与检查** QMD 可折叠、查找替换，也能只搜公式。分屏里的编译提示可以定位多写或漏写的冒号。
-- **主题与排版** 统一设置标题、底图和小标题。内容块可以加边框和底纹，行间公式默认与正文同大，也能单独调。
-- **引用与汇总** 从「插入」添加脚注或尾注、文献引用和书目页。子课件保留局部样式和纵向翻页。
-- **课件助手** 可以生成、试用三维互动图形。回答期间能准备下一条消息，连续五分钟没有进展才询问是否继续等待。
+- **示范课件** 随附英文课件《亚历山大角球》。旋转三维模型，追踪红圈在分叉口的变化。
+- **英文帮助** 操作手册和快速入门均可离线阅读，切换语言时保留当前章节。
+- **拖动引用** 从资源管理器拖入另一份 QMD，在插入线处引用子课件。
+- **内容排列** 选中相邻内容块，统一设置横排、竖排、对齐和间距。
+- **快捷设置** 选中图片、行间公式或互动组件即可调整大小，或打开「边框与底纹」。
 
 Mac 可连接本机 Codex 和 OpenCode。Windows 可连接已启动的本机 OpenAI 兼容服务或 ACP WebSocket。使用前请确认所选服务的权限和数据去向，文稿和附件可能发往远程模型。
 
@@ -149,12 +149,12 @@ Mac 可连接本机 Codex 和 OpenCode。Windows 可连接已启动的本机 Ope
 
 两端均从 npm 获取组件并校验，完成后可离线编辑、编译和演示本地课件。使用在线视频仍需联网。打开「设置」可导出 AI 创作技能或手动检查更新。沿用现有 QMD、相对资源路径、页面 ID 和笔迹格式。旧版导出的 HTML 可继续放映。
 
-**试用内置示例。** 打开 `index.qmd` 并另存为副本。预览第二页，拖动滑块改变直线的斜率，再用左右方向键切换演示步骤，观察图形和文字如何同步变化。
+**试用内置示例。** 从「帮助 → 亚历山大角球」打开英文课件。试讲第 4 页，逐步查看构造，再到第 13 页左右拖动红圈。三维模型需要 WebGL 2。应用在本机编译随附的 QMD、样式、插图和互动组件。中英文手册与快速入门均可离线阅读。
 
 ## 配套文件
 
-- **Mac 构建 151** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/Shuyue-Mac-0.4.2-build151-source.zip) · [AI 技能和示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/shuyue-qmd-Mac-0.4.2-build151.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/SHA256SUMS)
-- **Windows Beta 1** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.2-beta.1/Shuyue-Windows-0.4.2-beta.1-source.zip) · [AI 技能和示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.2-rc.151/shuyue-qmd-Mac-0.4.2-build151.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.2-beta.1/SHA256SUMS)
+- **Mac 构建 154** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.3-rc.154/Shuyue-Mac-0.4.3-build154-source.zip) · [AI 技能和示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.3-rc.154/shuyue-qmd-Mac-0.4.3-build154.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.3-rc.154/SHA256SUMS)
+- **Windows Beta 1** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.3-beta.1/Shuyue-Windows-0.4.3-beta.1-source.zip) · [AI 技能和示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.3-rc.154/shuyue-qmd-Mac-0.4.3-build154.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.3-beta.1/SHA256SUMS)
 
 这里是术曰的官方下载中心。GitHub 自动生成的 “Source code” 压缩包只含本站说明、版本记录和许可文件。请从上方链接获取应用及对应源码。原创程序采用 GPL-3.0-or-later。
 
