@@ -93,35 +93,37 @@ Check speaker notes and annotations before sharing. Recipients only need a moder
 
 ## Downloads
 
-**Simple Shuyue 0.4.4 is a prerelease.** Back up the app and your decks before trying Mac build 174 or Windows Beta 3.
+**Simple Shuyue 0.4.4 is a prerelease.** Back up the app and your decks before trying Mac build 174 or Windows Beta 4.
 
 | Computer | Installer | Corresponding source | Release notes |
 | --- | --- | --- | --- |
 | Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 19.74 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.174/Simple-Shuyue-0.4.4-build174-Apple-Silicon.dmg) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.174/Shuyue-Mac-0.4.4-build174-source.zip) | [Build 174](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.4-rc.174) |
-| Windows 10 or 11, x64 | [**Light installer** · 14.41 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.3/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.3/Shuyue-Windows-0.4.4-beta.3-source.zip) | [Beta 3](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.4-beta.3) |
+| Windows 10 or 11, x64 | [**Light installer** · 14.42 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.4/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.4/Shuyue-Windows-0.4.4-beta.4-source.zip) | [Beta 4](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.4-beta.4) |
 
 ### What’s new in 0.4.4
 
-1. Show a title in the outline and slide menu without taking up space on the slide.
-2. Create a separate folder for a new document and its media.
-3. Double-click a local HTML file in Explorer to preview it without running scripts.
-4. With autosave on, named documents save after ten seconds of inactivity or before you start a render or presentation.
-5. When you close or switch documents, Shuyue checks for unsaved changes and keeps edits made during a save.
-6. Crop an image to a circle, flip it, rotate it or adjust its colors without changing the original.
-7. Relink a moved or renamed video without losing its playback settings.
-8. Fit a video to the remaining slide height while keeping its aspect ratio.
-9. Export only selected video clips or keep the full videos included by default.
-10. Fixed several other known issues.
+1. Windows Beta 4 can find local Codex and OpenCode programs or let you choose their paths.
+2. Windows Setup now displays Chinese correctly. Browse or enter an installation folder and reuse it for upgrades.
+3. Show a title in the outline and slide menu without taking up space on the slide.
+4. Create a separate folder for a new document and its media.
+5. Double-click a local HTML file in Explorer to preview it without running scripts.
+6. With autosave on, named documents save after ten seconds of inactivity or before you start a render or presentation.
+7. When you close or switch documents, Shuyue checks for unsaved changes and keeps edits made during a save.
+8. Crop an image to a circle, flip it, rotate it or adjust its colors without changing the original.
+9. Relink a moved or renamed video without losing its playback settings.
+10. Fit a video to the remaining slide height while keeping its aspect ratio.
+11. Export only selected video clips or keep the full videos included by default.
+12. Fixed several other known issues.
 
 Playback ranges do not remove the full video. To share only the selected ranges, see [Export clips only](manual/mac-guide.en.md#part-5).
 
-Mac can connect to local Codex and OpenCode programs. Windows connects to a running local OpenAI-compatible service or an ACP WebSocket endpoint. Check the selected provider before sending course material, as it may use a remote model.
+Mac and Windows can connect to separately installed Codex and OpenCode command-line programs. On Windows, choose **View → Assistant → Agent settings** to detect a program or select its executable. Local OpenAI-compatible and ACP WebSocket services are still supported. Check the selected provider before sending course material, as it may use a remote model.
 
 ## First steps
 
 **Mac.** Open the DMG, drag Simple Shuyue to Applications, eject the disk image, and launch the app. A fresh installation downloads about 64 MB of components. Upgrades reuse verified components. This build is ad hoc signed and has not been notarized by Apple. macOS may block it.
 
-**Windows.** Close the app and run the unsigned light installer. It downloads missing .NET 8 Desktop x64, WebView2 and Deno components. First launch may download another 23 MB for Pandoc and TikZJax. Check the installer against the SHA-256 list before running it.
+**Windows.** Close the app and run the unsigned light installer. Enter a folder or click Browse. Upgrades default to the previous location. It downloads missing .NET 8 Desktop x64, WebView2 and Deno components. First launch may download another 23 MB for Pandoc and TikZJax. Check the installer against the SHA-256 list before running it.
 
 **Switch to English.** If the Mac app opens in Chinese, press **⌘,** (Command and comma) to open Settings. Under **界面语言** (Interface Language), choose **English** and click **保存设置** (Save Settings). This leaves the language of the deck unchanged.
 
@@ -132,7 +134,7 @@ Both apps verify components downloaded from npm. Once setup finishes, you can ed
 ## AI skill, source, and checksums
 
 - **Mac build 174** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.174/Shuyue-Mac-0.4.4-build174-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.174/shuyue-qmd-Mac-0.4.4-build174.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.174/SHA256SUMS)
-- **Windows Beta 3** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.3/Shuyue-Windows-0.4.4-beta.3-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.174/shuyue-qmd-Mac-0.4.4-build174.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.3/SHA256SUMS)
+- **Windows Beta 4** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.4/Shuyue-Windows-0.4.4-beta.4-source.zip) · [Export the included AI skill and examples from Settings](manual/mac-guide.en.md#part-6) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.4/SHA256SUMS)
 
 This is the official download repository. GitHub’s automatic **Source code** archives for this repository contain the download pages, help, release records and license notices. For the application source, use the archives listed above. Original work is licensed under GPL-3.0-or-later.
 
