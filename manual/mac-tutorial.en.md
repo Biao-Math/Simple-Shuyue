@@ -20,17 +20,23 @@ Make one slide that asks for the area of a square and displays the answer. Here 
 
    Type **Area of a square** over the selected title. On Mac, click **Select title** if you need to reselect it. Click the question below the title. Check that the new title appears in the outline.
 
-   ![The title Area of a square in the practice slide and the guide bar above it](help-images/en-square-title.png "The Mac guide bar shows the next action. Your changes stay in the practice file.")
+   ![The title Area of a square in the practice slide and the guide bar above it](help-images/en-square-title.png)
+
+   *The Mac guide bar shows the next action. Your changes stay in the practice file.*
 
 2. **Write the formula**
 
    On Mac click **Insert display equation** or press **Control+Shift+M**. On Windows use the formula button in the toolbar. Type `S=a` and leave the cursor after `a`. In the math toolbar below the canvas, open **Fractions and roots**. Hover over the first item in the second row. Its label is `^{}`.
 
-   ![Superscript template highlighted in the second row of Fractions and roots](help-images/en-math-superscript.png "The label shows the LaTeX that the button inserts.")
+   ![Superscript template highlighted in the second row of Fractions and roots](help-images/en-math-superscript.png)
+
+   *The label shows the LaTeX that the button inserts.*
 
    Click that template and type `2` inside the braces. You can also type the whole expression, `S=a^{2}`.
 
-   ![Display equation editor with S=a^{2} below the question](help-images/en-square-formula.png "Check that the 2 sits inside the braces. Press Return or Enter.")
+   ![Display equation editor with S=a^{2} below the question](help-images/en-square-formula.png)
+
+   *Check that the 2 sits inside the braces. Press Return or Enter.*
 
 3. **Check the slide**
 
@@ -42,7 +48,9 @@ Make one slide that asks for the area of a square and displays the answer. Here 
 
    Click **Save**. On Mac, click **Return to original** to go back to your previous document. On Windows, use **File → Recent Files** to switch back.
 
-   ![Mac guide bar showing Practice saved and Return to original](help-images/en-square-saved.png "You can continue working in the saved practice file or return to your lesson.")
+   ![Mac guide bar showing Practice saved and Return to original](help-images/en-square-saved.png)
+
+   *You can continue working in the saved practice file or return to your lesson.*
 
 **Keep writing**  Use the plus in the outline to add a second slide. Ask what happens when the side length doubles. To add a note after the sentence, use **Insert → Note (Footnote or Endnote)…**, choose footnotes, write the explanation and compile again. Use **Insert → Citation…** to cite an item from a bibliography.
 
