@@ -1,3 +1,20 @@
+# 术曰 0.4.4 的第三方组件 · Mac 174 与 Windows Beta 3
+
+[Mac 构建 174](releases/mac-v0.4.4-rc.174.md) 与 [Windows x64 Beta 3](releases/windows-v0.4.4-beta.3.md) 各自提供完整对应源码与构建脚本。原创程序、文档、技能和示例按 GPL-3.0-or-later 提供。各组件沿用原有的版权与许可，详细清单见对应源码中的 `THIRD_PARTY_NOTICES.md`。
+
+- 课件助手的消息列表使用 [Deep Chat 2.5.1](https://github.com/OvidijusParsiunas/deep-chat)，附有 [MIT 及依赖许可](licenses/Deep-Chat.txt)。Agent 由用户另行配置。
+- 文档设置使用 [yaml 2.9.1](https://github.com/eemeli/yaml) 的浏览器构建，附有 [ISC 许可](licenses/yaml.txt)。
+- 两端按需获取 [Deno 2.9.9](https://github.com/denoland/deno/tree/v2.9.9)、pandoc-wasm 1.2.0 和 @planktimerr/tikzjax 1.0.7。对应源码含 Deno、Pandoc、TikZJax 和字体的许可。
+- Windows 轻量安装包使用 [NSIS 及内置 LZMA 模块](https://nsis.sourceforge.io/License)（Igor Pavlov、Amir Szekely，CPL 1.0，含专用链接例外）。.NET 8 桌面运行库和 WebView2 Runtime 按需安装。WebView2 SDK 1.0.3650.58 的许可与通知见安装目录中的 `Notices`。
+- QMD 源码区使用 [Monaco Editor](https://github.com/microsoft/monaco-editor) 与 [Shiki](https://github.com/shikijs/shiki)。参见[组件许可](licenses/Monaco.txt)和[第三方声明](licenses/Monaco-ThirdParty.txt)。
+- 项目文件树使用 [monaco-vscode-api](https://github.com/CodinGame/monaco-vscode-api) 的资源管理器等服务，参见[组件及依赖许可](licenses/Explorer.txt)。
+- 三维互动组件使用 [Three.js r180](https://github.com/mrdoob/three.js/tree/r180)，含 OrbitControls 和 ParametricGeometry，参见 [MIT 许可](licenses/Three.txt)。
+
+- 文献样式选自 [Citation Style Language](https://github.com/citation-style-language/styles)。IEEE 样式由 Michael Berkowitz 等人编写，GB/T 7714—2015 顺序编码样式由牛耕田和 Zeping Lee 编写。两项保留原文件署名及 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 许可。样式检查使用 [@rgrove/parse-xml 5.2.0](https://github.com/rgrove/parse-xml)（Ryan Grove，ISC）。
+- 演示使用 [Reveal.js 5.2.1](https://registry.npmjs.org/reveal.js/-/reveal.js-5.2.1.tgz)（MIT）。本地视频另存片段使用 [Mediabunny 1.66.8](https://github.com/Vanilagy/mediabunny)（© Vanilagy and contributors，MPL 2.0）。[上游源码包](https://registry.npmjs.org/mediabunny/-/mediabunny-1.66.8.tgz)含 `package/src` 中的源文件。两端对应源码收录重建脚本 `tools/build-video.mjs` 和许可说明。
+
+---
+
 # 术曰 0.4.3 的第三方组件 · Mac 171 与 Windows Beta 4
 
 [Mac 构建 171](releases/mac-v0.4.3-rc.171.md) 与 [Windows x64 Beta 4](releases/windows-v0.4.3-beta.4.md) 各自提供完整对应源码与构建脚本。原创程序、文档、技能和示例按 GPL-3.0-or-later 提供。各组件沿用原有的版权与许可，详细清单见对应源码中的 `THIRD_PARTY_NOTICES.md`。
