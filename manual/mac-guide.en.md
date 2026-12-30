@@ -86,7 +86,7 @@ These steps apply to x64 PCs running Windows 10 or 11. Download the installer en
 #### Install the app
 
 1. Open the [Windows releases](https://github.com/Biao-Math/Simple-Shuyue/releases) and choose the file ending in `Windows-x64-Light-Setup.exe`. Verify the checksum against `SHA256SUMS`.
-2. Save and close the editor before upgrading. Run the installer for your user account. It checks for the .NET 8 Desktop Runtime, WebView2 and Deno and downloads missing components.
+2. Save and close the editor before upgrading. Run the installer for your user account. Beta 4 adds a directory page. Enter a path or click Browse to select a writable empty folder or the existing installation. Upgrades default to the last recorded path. Changing the path does not remove the previous folder. It checks for the .NET 8 Desktop Runtime, WebView2 and Deno and downloads missing components.
 3. Open **Simple Shuyue** from Start. Keep the network available until offline setup finishes.
 
 #### First launch and offline work
@@ -866,7 +866,11 @@ Refresh layout and numbering for the whole lesson below the canvas. If measureme
 
 Open the assistant from **View**. It can help draft slides, edit math, check layout and build interactive examples. When you attach the lesson it can read the current QMD, including unsaved edits, speaker notes, comments and hidden slides. A short document can accompany the message. Longer ones can be read in parts. An agent running on this computer may still send content to a remote model. For an attachments-only request, leave the document out. Earlier messages remain in an existing conversation.
 
-**Windows**  Start a trusted local service. Add a local OpenAI-compatible endpoint such as `http://127.0.0.1:1234/v1` or an ACP WebSocket address. Configure the model and tools on the service. Use Win+H for dictation. The following local program, sign-in and permission controls apply to Mac.
+The Windows 0.4.4 Beta 4 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
+
+Choose **Test** and verify the executable path. The program runs as your Windows user. Yes shares the local sign-in file, No starts with a fresh profile and Cancel stops the launch. Reuse requires an `auth.json` on the same volume. OpenCode may store several providers in this file. If needed, run `codex login` or `opencode auth login` first. Testing sends no lesson. A green dot confirms a local session only. Check the model and send `hello` by itself to verify a response.
+
+Beta 3 only supports running local services. **Add local service…** still accepts an endpoint such as `http://127.0.0.1:1234/v1` or a local ACP WebSocket. Use a trusted service with file and terminal tools disabled. Review each Windows edit before applying it. Use Win+H for dictation.
 
 <details>
 <summary>Connect a local agent on Mac</summary>
