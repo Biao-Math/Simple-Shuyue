@@ -1,6 +1,6 @@
-# 术曰 0.4.4 的第三方组件 · Mac 176 与 Windows Beta 6
+# 术曰 0.4.4 的第三方组件 · Mac 176 与 Windows Beta 7
 
-[Mac 构建 176](releases/mac-v0.4.4-rc.176.md)和 [Windows x64 Beta 6](releases/windows-v0.4.4-beta.6.md) 沿用下列 0.4.4 组件。各自的对应源码附完整许可、依赖版本和构建脚本。
+[Mac 构建 176](releases/mac-v0.4.4-rc.176.md)和 [Windows x64 Beta 7](releases/windows-v0.4.4-beta.7.md) 沿用下列 0.4.4 组件。各自的对应源码附完整许可、依赖版本和构建脚本。
 
 - 课件助手按需加载 PDF.js 4.10.38 和 SheetJS CE 0.20.3（Apache-2.0），以及 fflate 0.8.3（MIT）。参见[文档读取组件许可](licenses/Document-readers.txt)。
 - 本机工作助手连接使用 Model Context Protocol TypeScript SDK 1.32.3（MIT）。参见[SDK 与所用依赖许可](licenses/MCP-SDK.txt)。
