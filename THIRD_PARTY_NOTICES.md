@@ -1,6 +1,8 @@
-# 术曰 0.4.4 的第三方组件 · Mac 176 与 Windows Beta 7
+# 术曰 0.4.4 的第三方组件 · Mac 177 与 Windows Beta 8
 
-[Mac 构建 176](releases/mac-v0.4.4-rc.176.md)和 [Windows x64 Beta 7](releases/windows-v0.4.4-beta.7.md) 沿用下列 0.4.4 组件。各自的对应源码附完整许可、依赖版本和构建脚本。
+[Mac 构建 177](releases/mac-v0.4.4-rc.177.md)和 [Windows x64 Beta 8](releases/windows-v0.4.4-beta.8.md) 使用下列 0.4.4 组件。各自的对应源码附完整许可、依赖版本和构建脚本。
+
+- Mac 应用内更新使用 [Sparkle 2.11.2](https://github.com/sparkle-project/Sparkle/releases/tag/2.11.2)。参见 [MIT 许可证和随附的第三方声明](licenses/Sparkle.txt)。Windows 轻量版沿用 NSIS。
 
 - 课件助手按需加载 PDF.js 4.10.38 和 SheetJS CE 0.20.3（Apache-2.0），以及 fflate 0.8.3（MIT）。参见[文档读取组件许可](licenses/Document-readers.txt)。
 - 本机工作助手连接使用 Model Context Protocol TypeScript SDK 1.32.3（MIT）。参见[SDK 与所用依赖许可](licenses/MCP-SDK.txt)。
