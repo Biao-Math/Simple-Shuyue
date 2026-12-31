@@ -868,7 +868,7 @@ Refresh layout and numbering for the whole lesson below the canvas. If measureme
 
 Open the assistant from **View**. It can help draft slides, edit math, check layout and build interactive examples. When you attach the lesson it can read the current QMD, including unsaved edits, speaker notes, comments and hidden slides. A short document can accompany the message. Longer ones can be read in parts. An agent running on this computer may still send content to a remote model. For an attachments-only request, leave the document out. Earlier messages remain in an existing conversation.
 
-The Windows 0.4.4 Beta 6 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
+The Windows 0.4.4 Beta 7 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
 
 Choose **Test** and verify the executable path. The program runs as your Windows user. Yes shares the local sign-in file, No starts with a fresh profile and Cancel stops the launch. Reuse requires an `auth.json` on the same volume. OpenCode may store several providers in this file. If needed, run `codex login` or `opencode auth login` first. Testing sends no lesson. A green dot confirms a local session only. Check the model and send `hello` by itself to verify a response.
 
@@ -964,7 +964,7 @@ For a 3D example, request a Menger sponge with rotation, zoom and iterations 0 t
 
 Pairing is experimental. Both signed-in clients were tested on Mac. Windows tests covered local exchanges and edit review with a test client. Signed-in Windows sessions remain unverified.
 
-On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 176 or Windows Beta 6, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
+On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 176 or Windows Beta 7, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
 
 Send a question or attachments in Shuyue. After each send, click Task prompt, copy it to the same work chat and send it there. The client retrieves this material with shuyue_receive and returns one answer with shuyue_reply. Read the answer in Shuyue. Review changes before approving them. You can undo them afterwards.
 
@@ -1015,6 +1015,8 @@ Conversations are local to a document's folder and filename. Open the original a
 <a name="part-7"></a>
 
 ## Keyboard shortcuts
+
+In the Windows menu bar, focus View and press ↓ to select Assistant, then press Enter to open it. Press ↑ to start at the last available command or Esc to return to the menu bar. To format a paragraph, switch to Visual and select a paragraph. Page Settings also works in Source and Split views.
 
 | Action | Mac | Windows |
 | --- | --- | --- |
