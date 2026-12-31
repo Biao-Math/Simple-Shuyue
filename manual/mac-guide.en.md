@@ -873,7 +873,7 @@ Refresh layout and numbering for the whole lesson below the canvas. If measureme
 
 Open the assistant from **View**. It can help draft slides, edit math, check layout and build interactive examples. When you attach the lesson it can read the current QMD, including unsaved edits, speaker notes, comments and hidden slides. A short document can accompany the message. Longer ones can be read in parts. An agent running on this computer may still send content to a remote model. For an attachments-only request, leave the document out. Earlier messages remain in an existing conversation.
 
-The Windows 0.4.4 Beta 8 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
+The Windows 0.4.4 Beta 11 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
 
 Choose **Test** and verify the executable path. The program runs as your Windows user. Yes shares the local sign-in file, No starts with a fresh profile and Cancel stops the launch. Reuse requires an `auth.json` on the same volume. OpenCode may store several providers in this file. If needed, run `codex login` or `opencode auth login` first. Testing sends no lesson. A green dot confirms a local session only. Check the model and send `hello` by itself to verify a response.
 
@@ -917,7 +917,9 @@ Use the paperclip to choose a file. On Mac you can also drag files into the conv
 
 Attach a scanned PDF directly. No OCR is required. Auto keeps extractable text and sends pages without a text layer and detected scans as images. For diagrams or an unreliable text layer, choose Page images. Text only can omit pages. To choose pages, enter 3 or 2-4. The preview updates automatically. Check the page numbers and content before sending. An attachment-only message leaves out the open draft. Both the client and the model need image support. Accuracy on handwriting, equations and small print depends on the model. Shuyue keeps the current model. If it explicitly excludes images, choose one that accepts them in the model menu below the message.
 
-Attach up to five files per turn and up to 32 MiB per document. Text is limited to 120 KiB per file and a single pass reads at most 300 pages. Images and PDF page images together are limited to 32 images and about 3 MiB. The preview flags truncated text. If the PDF does not fit, select a smaller page range and send it in batches.
+Attach up to five files per turn, with up to 32 images including rendered PDF pages. Shuyue Assistant sets no file size limit on individual images or on all images in a turn combined. The selected client or model may compress images or limit the size it accepts. If needed, send a smaller copy or split the images across messages.
+
+PDFs and other non-image documents are limited to 32 MiB each. The assistant extracts up to 120 KiB of text per file and flags any truncation. It reads up to 300 pages at a time. Select a smaller page range if a scan contains too many page images.
 
 <a name="part-6-3"></a>
 
@@ -937,7 +939,13 @@ The shield menu lets you keep direct draft editing, request approval before each
 
 **Look up information on Mac**
 
-Request a web search. Check the query and service. On approval the app sends the displayed words to Exa. The model receives titles, URLs and excerpts from up to five results. Click a source to open it. Declining sends no query. Each search requires its own approval. The service can rate-limit requests. Ask separately to apply a finding to the draft.
+Desktop 0.4.4 prereleases (Mac 180 and Windows Beta 11) ask the selected Agent to use its own tools for pictures and sources. Some connections return links only. Review each one-time request. The canvas recognizes inline classes and selected lesson colors. Check the final layout in rehearsal. Help → Send Feedback keeps unsent drafts locally. No production inbox is configured.
+
+Ask the assistant to place a direct image link in a separate paragraph. After you approve the edit, Shuyue imports supported images into the lesson’s assets folder. Save the lesson for offline viewing. In existing drafts, click “Import image into lesson” on the canvas. Use direct HTTPS images up to 16 MiB from supported hosts such as Wikimedia Commons that allow cross-origin downloads. For web pages, redirects or failed imports, insert a local file.
+
+On Windows, click the microphone to dictate locally, then click again to stop (60 seconds maximum). The interface language selects an installed Chinese or English recognizer. Review the text and send manually. Install the corresponding speech pack or use Win+H if unavailable.
+
+For the legacy Mac search service, check the query and service. On approval the app sends the displayed words to Exa. The model receives titles, URLs and excerpts from up to five results. Click a source to open it. Declining sends no query. Each search requires its own approval. The service can rate-limit requests. Ask separately to apply a finding to the draft.
 
 For pictures, Openverse excludes Wikimedia Commons. With a Chinese query you can pick the Chinese wording, an English alternative or Pexels in Chinese. Enter a Pexels API key only in the dedicated secure input. A request uses only the displayed query and source. For a direct image, use an eligible public HTTPS URL without credentials.
 
@@ -969,7 +977,7 @@ For a 3D example, request a Menger sponge with rotation, zoom and iterations 0 t
 
 Pairing is experimental. Both signed-in clients were tested on Mac. Windows tests covered local exchanges and edit review with a test client. Signed-in Windows sessions remain unverified.
 
-On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 177 or Windows Beta 8, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
+On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 180 or Windows Beta 11, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
 
 Send a question or attachments in Shuyue. After each send, click Task prompt, copy it to the same work chat and send it there. The client retrieves this material with shuyue_receive and returns one answer with shuyue_reply. Read the answer in Shuyue. Review changes before approving them. You can undo them afterwards.
 
