@@ -50,8 +50,10 @@ If asked to install offline components, choose **Download and Install**. A full 
 
 1. Press **⌘,** and open **Software updates**. Check the installed version and build.
 2. Click **Check for updates**. If a newer Mac build is available, review its version, release status and notes before downloading.
-3. Save your work, quit Simple Shuyue and back up the app, QMD files and resource folders. Open the new disk image, drag the app to Applications and confirm replacement. Eject the image when copying finishes.
-4. Open the replacement, let it prepare any missing components and check the version again.
+3. Click **Update now** once. Shuyue downloads the full update, checks its signature, replaces the app and reopens it. You can cancel during the download. If you have unsaved changes, click **Save and update**. A failed save stops the update and keeps your draft open.
+4. After Shuyue reopens, check the version in **Software updates**. Follow any prompts to prepare missing runtime components.
+
+**If you only see Download**　Older apps and releases without signed update information require a manual installation. Back up the course and its resources, save and quit. Open the new disk image, drag Simple Shuyue to Applications and confirm replacement. Eject the image and open Shuyue from Applications.
 
 When Shuyue detects a previous installation after an upgrade, it shows a numbered list of changes once. Expand **What’s new** in **Software updates** to read the list again offline. On either platform, **Check for updates** requests the latest information from GitHub. You can read the changes before choosing whether to download and install the new version.
 
@@ -95,7 +97,10 @@ On first use the app may need about 23 MB for Pandoc and TikZJax. Preview a loca
 
 #### Check for updates
 
-Press **Ctrl+,**, select **Software updates** and click **Check for updates**. Check the platform, version and notes before downloading the light installer. Save, close the editor, back up your files and run the new installer. Reopen Simple Shuyue and verify both the version and a local preview.
+1. Press **Ctrl+,**, select **Software updates** and click **Check for updates**. Review the version and release notes.
+2. For the light edition in its original installation folder, click **Update now** or **Save and update** when offered. Shuyue verifies the update, installs it in place and reopens. If saving fails, your draft stays open. Check the original before retrying. Native Windows installation and restart are still being tested.
+3. For portable copies, older apps or releases without signed update information, use the download link. Back up the course and its resources, save and quit. Run the light installer in the original installation folder.
+4. Reopen Shuyue and verify the version and a local preview.
 
 #### Installation problems
 
@@ -868,7 +873,7 @@ Refresh layout and numbering for the whole lesson below the canvas. If measureme
 
 Open the assistant from **View**. It can help draft slides, edit math, check layout and build interactive examples. When you attach the lesson it can read the current QMD, including unsaved edits, speaker notes, comments and hidden slides. A short document can accompany the message. Longer ones can be read in parts. An agent running on this computer may still send content to a remote model. For an attachments-only request, leave the document out. Earlier messages remain in an existing conversation.
 
-The Windows 0.4.4 Beta 7 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
+The Windows 0.4.4 Beta 8 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
 
 Choose **Test** and verify the executable path. The program runs as your Windows user. Yes shares the local sign-in file, No starts with a fresh profile and Cancel stops the launch. Reuse requires an `auth.json` on the same volume. OpenCode may store several providers in this file. If needed, run `codex login` or `opencode auth login` first. Testing sends no lesson. A green dot confirms a local session only. Check the model and send `hello` by itself to verify a response.
 
@@ -964,7 +969,7 @@ For a 3D example, request a Menger sponge with rotation, zoom and iterations 0 t
 
 Pairing is experimental. Both signed-in clients were tested on Mac. Windows tests covered local exchanges and edit review with a test client. Signed-in Windows sessions remain unverified.
 
-On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 176 or Windows Beta 7, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
+On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 177 or Windows Beta 8, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
 
 Send a question or attachments in Shuyue. After each send, click Task prompt, copy it to the same work chat and send it there. The client retrieves this material with shuyue_receive and returns one answer with shuyue_reply. Read the answer in Shuyue. Review changes before approving them. You can undo them afterwards.
 
