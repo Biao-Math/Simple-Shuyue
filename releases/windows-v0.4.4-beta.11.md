@@ -1,14 +1,18 @@
 # Simple Shuyue for Windows 0.4.4 Beta 11（x64，预发布）
 
-[下载 Windows x64 轻量安装包 / Windows x64 light installer](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) · [完整对应源码 ZIP / Corresponding source](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Shuyue-Windows-0.4.4-beta.11-source.zip) · [SHA256SUMS](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/SHA256SUMS)
+[下载 Windows x64 轻量安装包 / Windows x64 light installer](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) · [完整对应源码 ZIP / Corresponding source](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Shuyue-Windows-0.4.4-beta.11-source.zip) · [SHA256SUMS](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/SHA256SUMS) · [签名更新清单 / Signed update feed](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Simple-Shuyue-Windows-update.json)
 
 适用于 **Windows 10 / 11 x64**。安装包未使用 Authenticode 签名，Windows 可能会提示。请核对来源和校验值，保留系统安全保护。
 
-**升级方式**　本次预发布请手动下载并校验安装包。旧版可在「设置 → 软件更新」查看下载链接。本次未提供应用内自动安装所需的签名清单。
+**2026-12-31 补充**　已添加签名更新清单，原安装文件和源码保持不变。
+
+**升级方式**　Mac 177 和 Windows 轻量版 Beta 8 可在「设置 → 软件更新」中检查新版。看到「立即更新」或「保存并更新」后点按即可。更早的版本请手动安装。Windows 便携版仍需手动升级。轻量版请保留安装时登记的目录。
 
 **试用范围**　搜图能力取决于所选 Agent、账号与连接。请核对图源和使用许可。支持部分可跨域下载的 HTTPS 图片直链，单图最多 16 MiB。下载后请保存课件和同目录的 assets 文件夹。反馈暂时只能保存本机草稿。Windows 听写需启用麦克风和对应语言的系统识别器。真实麦克风及 Windows 上的 Agent 搜图尚待实机验证。
 
-**Upgrading**　Download and verify the installer manually for this prerelease. Settings → Software updates provides the download link. This release has no signed feed for in-app installation.
+**2026-12-31 update**　Signed update feeds are now available. The original installers and source archives are unchanged.
+
+**Upgrading**　On Mac build 177 or Windows light Beta 8, check Settings → Software updates. Choose Update now or Save and update when offered. Earlier versions require a manual install. Keep the light edition in its registered folder. Portable copies still require manual upgrades.
 
 Search depends on the connected Agent, account and tools. Check image rights. Direct imports support selected HTTPS hosts that allow cross-origin downloads, up to 16 MiB per image. Keep the assets folder with your saved lesson. Feedback is limited to local drafts. Windows dictation requires a microphone and a matching Windows recognizer. Physical microphone input and live Agent image search on Windows still need testing.
 
@@ -66,7 +70,7 @@ Search depends on the connected Agent, account and tools. Check image rights. Di
 
 ## 安装和升级
 
-保存文稿，备份现有应用、课件和资源，退出术曰。在下载目录的 PowerShell 中运行 `Get-FileHash .\Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe -Algorithm SHA256`，核对 `SHA256SUMS` 中的同名记录。运行轻量安装包，升级时沿用原目录。安装和首次启动可能需要联网下载 .NET 8 Desktop x64、WebView2、Deno、Pandoc 和 TikZJax。组件就绪后可离线编辑、编译和放映。在 Windows Server 2022 验证了安装、QMD 关联、WebView2 编辑、导出和卸载。Windows 10/11 实体机上的更新仍待验证。
+保存文稿，备份现有应用、课件和资源，退出术曰。在下载目录的 PowerShell 中运行 `Get-FileHash .\Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe -Algorithm SHA256`，核对 `SHA256SUMS` 中的同名记录。运行轻量安装包，升级时沿用原目录。安装和首次启动可能需要联网下载 .NET 8 Desktop x64、WebView2、Deno、Pandoc 和 TikZJax。组件就绪后可离线编辑、编译和放映。在 Windows Server 2022 验证了安装、QMD 关联、WebView2 编辑、导出和卸载。Windows 10/11 实体机上的更新仍待验证。签名清单用于校验更新包，系统签名状态见上文。
 
 旧 QMD、相对资源、页面 ID、Vizzy、笔迹和已导出的 HTML 可继续使用。旧课件需要新版放映功能时再重新编译。可从设置导出配套的中英文 AI 技能和示例。安装软件无需下载源码，重建请用本页的对应源码 ZIP。GitHub 自动生成的归档仅含下载中心资料。如需回退，先备份，再安装[上一版 Windows Beta 8](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.4-beta.8)。
 
