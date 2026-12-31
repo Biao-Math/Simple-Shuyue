@@ -86,7 +86,7 @@ These steps apply to x64 PCs running Windows 10 or 11. Download the installer en
 #### Install the app
 
 1. Open the [Windows releases](https://github.com/Biao-Math/Simple-Shuyue/releases) and choose the file ending in `Windows-x64-Light-Setup.exe`. Verify the checksum against `SHA256SUMS`.
-2. Save and close the editor before upgrading. Run the installer for your user account. Beta 4 adds a directory page. Enter a path or click Browse to select a writable empty folder or the existing installation. Upgrades default to the last recorded path. Changing the path does not remove the previous folder. It checks for the .NET 8 Desktop Runtime, WebView2 and Deno and downloads missing components.
+2. Save and close the editor before upgrading. Run the installer for your user account. Enter a path or click Browse to select a writable empty folder or the existing installation. Setup reuses the last recorded path. If you chose a custom folder in Beta 3, select it again when upgrading. Changing the path does not remove the previous folder. It checks for the .NET 8 Desktop Runtime, WebView2 and Deno and downloads missing components.
 3. Open **Simple Shuyue** from Start. Keep the network available until offline setup finishes.
 
 #### First launch and offline work
@@ -190,6 +190,8 @@ Open **File → Version History** to turn autosave on or off. With autosave off,
 <a name="recover-quick"></a>
 
 ### Recover an earlier version
+
+In the visual editor, format one word as inline code and add a link to another word. Undo once to remove the link. Undo again to remove the code formatting.
 
 For a recent edit, use **Edit → Undo**. To go further back, choose **File → Version History**, select a disk backup or unsaved draft and inspect the text. Restore it to the editor. Autosave pauses while you check the result. Save As keeps both versions. Save replaces the active file.
 
@@ -866,7 +868,7 @@ Refresh layout and numbering for the whole lesson below the canvas. If measureme
 
 Open the assistant from **View**. It can help draft slides, edit math, check layout and build interactive examples. When you attach the lesson it can read the current QMD, including unsaved edits, speaker notes, comments and hidden slides. A short document can accompany the message. Longer ones can be read in parts. An agent running on this computer may still send content to a remote model. For an attachments-only request, leave the document out. Earlier messages remain in an existing conversation.
 
-The Windows 0.4.4 Beta 4 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
+The Windows 0.4.4 Beta 6 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
 
 Choose **Test** and verify the executable path. The program runs as your Windows user. Yes shares the local sign-in file, No starts with a fresh profile and Cancel stops the launch. Reuse requires an `auth.json` on the same volume. OpenCode may store several providers in this file. If needed, run `codex login` or `opencode auth login` first. Testing sends no lesson. A green dot confirms a local session only. Check the model and send `hello` by itself to verify a response.
 
@@ -904,7 +906,13 @@ Directly referenced local files can be read as needed. Built-in material is read
 
 ### Attach material or dictate a request
 
-Drag a file into the conversation or paste a file or screenshot. Check the attachments before sending. Pasted plain text goes into the message. On Mac, click the microphone and grant access when prompted. Click again to finish a recording of up to 55 seconds. Review the locally transcribed symbols and names before sending.
+On Mac, use ⌘V to paste a file or screenshot. On Windows, use Ctrl+V to paste a screenshot. Check the attachments before sending. Pasted plain text goes into the message. On Mac, click the microphone and grant access when prompted. Click again to finish a recording of up to 55 seconds. Review the locally transcribed symbols and names before sending.
+
+Use the paperclip to choose a file. On Mac you can also drag files into the conversation. On Windows, use the file picker. Shuyue checks content regardless of the filename extension. It reads PDF, Word, PowerPoint, Excel, OpenDocument and plain text. Click the filename to review the outgoing material, especially tables, equations, hidden slides and legacy Office documents. Extracted text may lose reading order or layout. Unlock encrypted documents first.
+
+Attach a scanned PDF directly. No OCR is required. Auto keeps extractable text and sends pages without a text layer and detected scans as images. For diagrams or an unreliable text layer, choose Page images. Text only can omit pages. To choose pages, enter 3 or 2-4. The preview updates automatically. Check the page numbers and content before sending. An attachment-only message leaves out the open draft. Both the client and the model need image support. Accuracy on handwriting, equations and small print depends on the model. Shuyue keeps the current model. If it explicitly excludes images, choose one that accepts them in the model menu below the message.
+
+Attach up to five files per turn and up to 32 MiB per document. Text is limited to 120 KiB per file and a single pass reads at most 300 pages. Images and PDF page images together are limited to 32 images and about 3 MiB. The preview flags truncated text. If the PDF does not fit, select a smaller page range and send it in batches.
 
 <a name="part-6-3"></a>
 
@@ -949,6 +957,20 @@ Use the undo action in the reply to restore the draft, including multiple slides
 Request a specific control and result. Try *Insert a square with a side-length slider. Update the area while I drag.* Review the HTML and JavaScript and try the component. End the trial and approve the edit to save a file in `components/` and insert a reference. Undo restores the lesson and keeps the component file.
 
 For a 3D example, request a Menger sponge with rotation, zoom and iterations 0 through 4. Check that iteration 1 has 20 cubes and iteration 4 has 160,000. The bundled Three.js r180 runtime is shared by components in one presentation. The device needs WebGL 2. Keep `components/` with the editable lesson. For offline playback, extract the presentation and keep `shuyue-runtime` beside `index.html`.
+
+<a name="part-6-7"></a>
+
+### Receiving tasks in WorkBuddy or Kimi Work
+
+Pairing is experimental. Both signed-in clients were tested on Mac. Windows tests covered local exchanges and edit review with a test client. Signed-in Windows sessions remain unverified.
+
+On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 176 or Windows Beta 6, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
+
+Send a question or attachments in Shuyue. After each send, click Task prompt, copy it to the same work chat and send it there. The client retrieves this material with shuyue_receive and returns one answer with shuyue_reply. Read the answer in Shuyue. Review changes before approving them. You can undo them afterwards.
+
+The prompt includes a temporary pairing code for this chat. Share it only with a trusted local client. The client may send material to a remote model. It can use a configured MCP connector or its own local tools without installing a plugin. If asked to run a command, check that its 127.0.0.1 address, port and path match the URL in Shuyue. The client only needs to exchange this turn and view its images. Do not grant access to the lesson folder. Clients without local tools need a Streamable HTTP connector that can reach the local URL.
+
+Copy a fresh prompt after reopening Shuyue or pairing again. The address or code may change. Decline requests to search or delete existing files or to expand access. Each task can be retrieved once. If the client loses the reply ticket, stop waiting in Shuyue. If this chat has no new draft, files or queued messages, Shuyue puts the question and attachments back in the composer for review. Pair again and resend manually. A task expires after ten minutes. Pair again after stopping, disconnecting or 30 minutes of inactivity. Material already retrieved cannot be recalled. Shuyue provides no file, search or additional reading tools on this connection. Both clients read text and images, returned replies and proposed edits on Mac. Approval and undo were also tested. The Windows interface has been tested locally. Signed-in Windows clients still need verification.
 
 <a name="faq"></a>
 
