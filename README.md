@@ -132,7 +132,7 @@ AI 生成的课件仍然是普通的 QMD 文件，可以在术曰中继续进行
 | Apple 芯片 Mac · macOS 15 或更高版本 | [**Mac 安装镜像** · 22.32 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Simple-Shuyue-0.4.4-build180-Apple-Silicon.dmg) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Shuyue-Mac-0.4.4-build180-source.zip) | [构建 180](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.4-rc.180) |
 | Windows 10 / 11 x64 | [**轻量安装包** · 15.25 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Shuyue-Windows-0.4.4-beta.11-source.zip) | [Beta 11](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.4-beta.11) |
 
-**从旧版升级**　本次预发布请手动下载并校验安装包。可在「设置 → 软件更新」中查看下载链接，本次不提供应用内自动安装。
+**从旧版升级**　Mac 构建 177 和 Windows 轻量安装版 Beta 8 可打开「设置 → 软件更新」，点击「检查更新」，再选「立即更新」或「保存并更新」。Windows 轻量版请保留原安装目录。更早版本、便携版和自含目录请手动安装。
 
 ### 0.4.4 更新要点
 

@@ -1,14 +1,18 @@
 # Simple Shuyue for Mac 0.4.4（构建 180，预发布）
 
-[下载 Mac 安装镜像 / Mac disk image](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Simple-Shuyue-0.4.4-build180-Apple-Silicon.dmg) · [完整对应源码 ZIP / Corresponding source](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Shuyue-Mac-0.4.4-build180-source.zip) · [AI 技能和示例 / AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/shuyue-qmd-Mac-0.4.4-build180.zip) · [SHA256SUMS](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/SHA256SUMS)
+[下载 Mac 安装镜像 / Mac disk image](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Simple-Shuyue-0.4.4-build180-Apple-Silicon.dmg) · [完整对应源码 ZIP / Corresponding source](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Shuyue-Mac-0.4.4-build180-source.zip) · [AI 技能和示例 / AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/shuyue-qmd-Mac-0.4.4-build180.zip) · [SHA256SUMS](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/SHA256SUMS) · [签名更新清单 / Signed update feed](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Simple-Shuyue-Mac-appcast.xml)
 
 适用于 **Apple 芯片 Mac，macOS 15 或更高版本**。此版采用本地临时签名，未经 Developer ID 签名和 Apple 公证，macOS 可能阻止打开。请核对来源和校验值，保留系统安全保护。
 
-**升级方式**　本次预发布请手动下载并校验安装包。旧版可在「设置 → 软件更新」查看下载链接。本次未提供应用内自动安装所需的签名清单。
+**2026-12-31 补充**　已添加签名更新清单，原安装文件和源码保持不变。
+
+**升级方式**　Mac 177 和 Windows 轻量版 Beta 8 可在「设置 → 软件更新」中检查新版。看到「立即更新」或「保存并更新」后点按即可。更早的版本请手动安装。请从「应用程序」运行术曰，不要直接在磁盘镜像中运行。
 
 **试用范围**　搜图能力取决于所选 Agent、账号与连接。请核对图源和使用许可。支持部分可跨域下载的 HTTPS 图片直链，单图最多 16 MiB。下载后请保存课件和同目录的 assets 文件夹。反馈暂时只能保存本机草稿。新版插图已用此前的真实 Codex 回复复测。尚未在新装系统完整验证账号登录和工具授权。
 
-**Upgrading**　Download and verify the installer manually for this prerelease. Settings → Software updates provides the download link. This release has no signed feed for in-app installation.
+**2026-12-31 update**　Signed update feeds are now available. The original installers and source archives are unchanged.
+
+**Upgrading**　On Mac build 177 or Windows light Beta 8, check Settings → Software updates. Choose Update now or Save and update when offered. Earlier versions require a manual install. Run the app from Applications after copying it out of the disk image.
 
 Search depends on the connected Agent, account and tools. Check image rights. Direct imports support selected HTTPS hosts that allow cross-origin downloads, up to 16 MiB per image. Keep the assets folder with your saved lesson. Feedback is limited to local drafts. Image imports were tested by replaying real Codex replies. A fresh account sign-in and authorization flow still needs testing.
 
@@ -66,7 +70,7 @@ Search depends on the connected Agent, account and tools. Check image rights. Di
 
 ## 安装和升级
 
-保存文稿，备份现有应用、课件和资源，退出术曰。在下载目录的终端中运行 `shasum -a 256 Simple-Shuyue-0.4.4-build180-Apple-Silicon.dmg`，核对 `SHA256SUMS` 中的同名记录。打开镜像，把 Simple Shuyue 拖进「应用程序」，推出镜像后启动。首次启动按提示联网下载缺少的 Deno、Pandoc 和 TikZJax 组件。组件就绪后可离线编辑、编译和放映。在 Apple 芯片 Mac 上核对了镜像、应用、离线编译和导出。在隔离环境用测试包验证了保存、替换和重启。
+保存文稿，备份现有应用、课件和资源，退出术曰。在下载目录的终端中运行 `shasum -a 256 Simple-Shuyue-0.4.4-build180-Apple-Silicon.dmg`，核对 `SHA256SUMS` 中的同名记录。打开镜像，把 Simple Shuyue 拖进「应用程序」，推出镜像后启动。首次启动按提示联网下载缺少的 Deno、Pandoc 和 TikZJax 组件。组件就绪后可离线编辑、编译和放映。在 Apple 芯片 Mac 上核对了镜像、应用、离线编译和导出。在隔离环境用测试包验证了保存、替换和重启。签名清单用于校验更新包，系统签名状态见上文。
 
 旧 QMD、相对资源、页面 ID、Vizzy、笔迹和已导出的 HTML 可继续使用。旧课件需要新版放映功能时再重新编译。可从设置导出配套的中英文 AI 技能和示例。安装软件无需下载源码，重建请用本页的对应源码 ZIP。GitHub 自动生成的归档仅含下载中心资料。如需回退，先备份，再安装[上一版 Mac 177](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.4-rc.177)。
 

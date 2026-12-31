@@ -100,7 +100,7 @@ Check speaker notes and annotations before sharing. Recipients only need a moder
 | Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 22.32 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Simple-Shuyue-0.4.4-build180-Apple-Silicon.dmg) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Shuyue-Mac-0.4.4-build180-source.zip) | [Build 180](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.4-rc.180) |
 | Windows 10 or 11, x64 | [**Light installer** · 15.25 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Shuyue-Windows-0.4.4-beta.11-source.zip) | [Beta 11](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.4-beta.11) |
 
-**Updating Shuyue**　Download and verify the installer manually for this prerelease. Settings → Software updates provides the download link. In-app installation is unavailable for this build.
+**Updating Shuyue**　On Mac build 177 or the Windows light installer edition Beta 8, open **Settings → Software updates**. Select **Check for updates**, then **Update now** or **Save and update**. Keep the Windows installation in its original folder. Earlier versions, portable copies and self-contained builds require manual installation.
 
 ### What’s new in 0.4.4
 
