@@ -125,34 +125,38 @@ AI 生成的课件仍然是普通的 QMD 文件，可以在术曰中继续进行
 
 ## 下载安装包
 
-**0.4.4 预发布版**同时提供 Mac 构建 177 和 Windows Beta 8。试用前请备份现有应用和课件。
+**0.4.4 预发布版**同时提供 Mac 构建 180 和 Windows Beta 11。试用前请备份现有应用和课件。
 
 | 电脑 | 安装包 | 对应源码 | 版本说明 |
 | --- | --- | --- | --- |
-| Apple 芯片 Mac · macOS 15 或更高版本 | [**Mac 安装镜像** · 22.31 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.177/Simple-Shuyue-0.4.4-build177-Apple-Silicon.dmg) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.177/Shuyue-Mac-0.4.4-build177-source.zip) | [构建 177](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.4-rc.177) |
-| Windows 10 / 11 x64 | [**轻量安装包** · 15.04 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.8/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.8/Shuyue-Windows-0.4.4-beta.8-source.zip) | [Beta 8](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.4-beta.8) |
+| Apple 芯片 Mac · macOS 15 或更高版本 | [**Mac 安装镜像** · 22.32 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Simple-Shuyue-0.4.4-build180-Apple-Silicon.dmg) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Shuyue-Mac-0.4.4-build180-source.zip) | [构建 180](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.4-rc.180) |
+| Windows 10 / 11 x64 | [**轻量安装包** · 15.25 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) | [源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Shuyue-Windows-0.4.4-beta.11-source.zip) | [Beta 11](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.4-beta.11) |
 
-**从旧版升级，请先手动安装这一次。** 以后有带签名清单的新版时，打开「设置 → 软件更新」（Mac 按 ⌘,，Windows 按 Ctrl+,），点「检查更新」。看到「立即更新」或「保存并更新」后点一次，术曰会下载、校验、安装并重启。Windows 请使用原安装目录中的轻量版，便携版仍需手动升级。
+**从旧版升级**　本次预发布请手动下载并校验安装包。可在「设置 → 软件更新」中查看下载链接，本次不提供应用内自动安装。
 
 ### 0.4.4 更新要点
 
-1. 在「软件更新」检查新版。看到「立即更新」或「保存并更新」时，点一次即可下载、校验、安装并重启。保存失败时会保留草稿并停止更新。
-2. Windows Beta 7 修复了用向下键打开菜单会跳过首项的问题。聚焦「视图」后按 ↓ 即可选中「课件助手」，按 ↑ 可从末项开始。
-3. Windows 在源码和分屏中停用「段落排版」。切回可视化并点选正文段落即可使用。「页面设置」在三种视图中均可用。
-4. 课件助手可读取 PDF、Word、PowerPoint 和表格。扫描 PDF 可按页发给支持图片的模型，无需先做 OCR。点文件名查看发送内容或选择页码。
-5. 可与本机 WorkBuddy 或 Kimi Work 配对。在客户端领取任务，回到术曰核对答复、确认改稿或撤销。
-6. Windows 可连接本机 Codex 和 OpenCode，支持自动检测和手动选择程序。
-7. Windows 安装程序修复了中文乱码，可浏览或输入安装位置，升级时沿用上次记录的目录。
-8. 标题可以只显示在大纲和放映菜单中，页面上不留空位。
-9. 新建文件时可以为文稿和素材创建独立文件夹。
-10. 在资源管理器里双击本地 HTML 文件即可静态预览。
-11. 开启自动保存后，已命名的文稿会在停笔 10 秒后或主动编译、试讲前保存。
-12. 关闭或切换文稿时，术曰会检查未保存的修改，并保留保存期间的新编辑。
-13. 图片可以裁成圆形、翻转、旋转或调色，原图保持不变。
-14. 本地视频移动或改名后，可以重新定位文件并保留播放设置。
-15. 正文视频可以按原比例填满页面剩余高度。
-16. 导出时可选择只打包本地视频选段，默认仍包含原片。
-17. 修复了其他一些已知问题。
+1. 课件助手可请所选 Agent 自行搜图。确认改稿后，术曰会导入 Wikimedia Commons 等支持的图片直链。保存后可离线看图，旧稿可点「下载图片到课件」。
+2. Windows 课件助手增加语音输入。需要麦克风和系统语音识别支持，转写后可修改再发送。
+3. 可视化画布改进了行内样式和配色显示。最终效果请在试讲中核对。
+4. 帮助菜单增加意见反馈，可保留本机草稿。本次预发布暂未开通收件。
+5. 在「软件更新」检查新版。看到「立即更新」或「保存并更新」时，点一次即可下载、校验、安装并重启。保存失败时会保留草稿并停止更新。
+6. Windows Beta 7 修复了用向下键打开菜单会跳过首项的问题。聚焦「视图」后按 ↓ 即可选中「课件助手」，按 ↑ 可从末项开始。
+7. Windows 在源码和分屏中停用「段落排版」。切回可视化并点选正文段落即可使用。「页面设置」在三种视图中均可用。
+8. 课件助手取消了单张图片和每轮图片总大小的限制。所选客户端或模型仍可能限制图片大小。课件助手可读取 PDF、Word、PowerPoint 和表格。扫描 PDF 可按页发给支持图片的模型，无需先做 OCR。点文件名查看发送内容或选择页码。
+9. 可与本机 WorkBuddy 或 Kimi Work 配对。在客户端领取任务，回到术曰核对答复、确认改稿或撤销。
+10. Windows 可连接本机 Codex 和 OpenCode，支持自动检测和手动选择程序。
+11. Windows 安装程序修复了中文乱码，可浏览或输入安装位置，升级时沿用上次记录的目录。
+12. 标题可以只显示在大纲和放映菜单中，页面上不留空位。
+13. 新建文件时可以为文稿和素材创建独立文件夹。
+14. 在资源管理器里双击本地 HTML 文件即可静态预览。
+15. 开启自动保存后，已命名的文稿会在停笔 10 秒后或主动编译、试讲前保存。
+16. 关闭或切换文稿时，术曰会检查未保存的修改，并保留保存期间的新编辑。
+17. 图片可以裁成圆形、翻转、旋转或调色，原图保持不变。
+18. 本地视频移动或改名后，可以重新定位文件并保留播放设置。
+19. 正文视频可以按原比例填满页面剩余高度。
+20. 导出时可选择只打包本地视频选段，默认仍包含原片。
+21. 修复了其他一些已知问题。
 
 设置播放范围后，导出包默认仍包含原片。若只想分享片段，请参阅[只导出选段](manual/mac-guide.md#part-5)。
 
@@ -173,8 +177,8 @@ Mac 和 Windows 都可连接另行安装的 Codex 和 OpenCode 命令行程序�
 
 ## 配套文件
 
-- **Mac 构建 177** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.177/Shuyue-Mac-0.4.4-build177-source.zip) · [AI 技能和示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.177/shuyue-qmd-Mac-0.4.4-build177.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.177/SHA256SUMS)
-- **Windows Beta 8** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.8/Shuyue-Windows-0.4.4-beta.8-source.zip) · [从设置导出随附的 AI 技能和示例](manual/mac-guide.md#part-6) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.8/SHA256SUMS)
+- **Mac 构建 180** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Shuyue-Mac-0.4.4-build180-source.zip) · [AI 技能和示例](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/shuyue-qmd-Mac-0.4.4-build180.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/SHA256SUMS)
+- **Windows Beta 11** · [对应源码和构建脚本](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Shuyue-Windows-0.4.4-beta.11-source.zip) · [从设置导出随附的 AI 技能和示例](manual/mac-guide.md#part-6) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/SHA256SUMS)
 
 这里是术曰的官方下载中心。GitHub 自动生成的 “Source code” 压缩包只含本站说明、帮助文档、版本记录和许可文件。请从上方链接获取应用及对应源码。原创程序采用 GPL-3.0-or-later。
 
