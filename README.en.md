@@ -93,21 +93,23 @@ Check speaker notes and annotations before sharing. Recipients only need a moder
 
 ## Downloads
 
-**Simple Shuyue 0.4.4 is a prerelease.** Back up the app and your decks before trying Mac build 180 or Windows Beta 11.
+**Simple Shuyue 0.4.4 is a prerelease.** Back up the app and your decks before trying Mac build 190 or Windows Beta 20.
 
 | Computer | Installer | Corresponding source | Release notes |
 | --- | --- | --- | --- |
-| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 22.32 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Simple-Shuyue-0.4.4-build180-Apple-Silicon.dmg) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Shuyue-Mac-0.4.4-build180-source.zip) | [Build 180](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.4-rc.180) |
-| Windows 10 or 11, x64 | [**Light installer** · 15.25 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Shuyue-Windows-0.4.4-beta.11-source.zip) | [Beta 11](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.4-beta.11) |
+| Apple Silicon Mac, macOS 15 or later | [**Mac disk image** · 22.49 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/Simple-Shuyue-0.4.4-build190-Apple-Silicon.dmg) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/Shuyue-Mac-0.4.4-build190-source.zip) | [Build 190](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/mac-v0.4.4-rc.190) |
+| Windows 10 or 11, x64 | [**Light installer** · 15.31 MiB](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.20/Simple-Shuyue-0.4.4-Windows-x64-Light-Setup.exe) | [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.20/Shuyue-Windows-0.4.4-beta.20-source.zip) | [Beta 20](https://github.com/Biao-Math/Simple-Shuyue/releases/tag/windows-v0.4.4-beta.20) |
 
-**Updating Shuyue**　On Mac build 177 or the Windows light installer edition Beta 8, open **Settings → Software updates**. Select **Check for updates**, then **Update now** or **Save and update**. Keep the Windows installation in its original folder. Earlier versions, portable copies and self-contained builds require manual installation.
+**Updating Shuyue**　In Mac build 177 or later and Windows light Beta 8 or later, open **Settings → Software updates** and choose **Check for updates**, then **Update now** or **Save and update**. Keep the Windows light edition in its original folder. Install manually on older versions or portable copies.
+
+**New in Mac 190 and Windows Beta 20.** Paste screenshots with ⌘V or Ctrl+V in **Help → Send Feedback**. Save up to nine pictures with your draft. In Explorer, press Space to preview text, PDFs and static HTML decks. The visual editor follows table widths and pictures in columns more closely. Windows shows which components are loading and keeps recognized text when you stop dictation. See the platform notes above for testing limits.
 
 ### What’s new in 0.4.4
 
-1. The selected Agent can search for pictures. Approve an edit to import supported direct images from Wikimedia Commons and other supported sites. Save for offline use. In existing lessons, choose Import image into lesson.
+1. The selected Agent can search for pictures. Preview an image and choose Use this image to add a request to your draft. Approve an edit to import supported direct images from Wikimedia Commons and other supported sites. Save for offline use. In existing lessons, choose Import image into lesson.
 2. On Windows, dictate a message using a microphone and an installed speech recognizer. Review and edit the transcript before sending.
 3. The visual editor now displays more inline styles and colors. Check the final layout in presentation mode.
-4. The Help menu now offers Feedback. You can keep a local draft. Delivery is not enabled in this prerelease.
+4. Mac 190 and Windows Beta 20 support up to 9 images per response in Send Feedback. Paste screenshots or select several with Choose File. Click a thumbnail to enlarge it or × to remove it. Save keeps text and images together on this device. Choose Submit, confirm the upload and review the form before submitting. Snipping Tool and delivery on physical Windows 10/11 devices still need verification.
 5. Check for a new version in Software updates. When offered, click Update now or Save and update once to download, verify, install and reopen Shuyue. If saving fails, the update stops and your draft stays open.
 6. Windows Beta 7 fixes a skipped command when opening a menu with ↓. Focus View and press ↓ to select Assistant, or press ↑ to start at the last available command.
 7. On Windows, Paragraph is disabled in Source and Split views. Select a paragraph in Visual to use it. Page Settings works in all three views.
@@ -125,6 +127,7 @@ Check speaker notes and annotations before sharing. Recipients only need a moder
 19. Fit a video to the remaining slide height while keeping its aspect ratio.
 20. Export only selected video clips or keep the full videos included by default.
 21. Fixed several other known issues.
+
 
 Playback ranges do not remove the full video. To share only the selected ranges, see [Export clips only](manual/mac-guide.en.md#part-5).
 
@@ -148,8 +151,8 @@ Both apps verify components downloaded from npm. Once setup finishes, you can ed
 
 ## AI skill, source, and checksums
 
-- **Mac build 180** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/Shuyue-Mac-0.4.4-build180-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/shuyue-qmd-Mac-0.4.4-build180.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.180/SHA256SUMS)
-- **Windows Beta 11** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/Shuyue-Windows-0.4.4-beta.11-source.zip) · [Export the included AI skill and examples from Settings](manual/mac-guide.en.md#part-6) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.11/SHA256SUMS)
+- **Mac build 190** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/Shuyue-Mac-0.4.4-build190-source.zip) · [AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/shuyue-qmd-Mac-0.4.4-build190.zip) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/SHA256SUMS)
+- **Windows Beta 20** · [Source and build scripts](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.20/Shuyue-Windows-0.4.4-beta.20-source.zip) · [Export the included AI skill and examples from Settings](manual/mac-guide.en.md#part-6) · [SHA-256](https://github.com/Biao-Math/Simple-Shuyue/releases/download/windows-v0.4.4-beta.20/SHA256SUMS)
 
 This is the official download repository. GitHub’s automatic **Source code** archives for this repository contain the download pages, help, release records and license notices. For the application source, use the archives listed above. Original work is licensed under GPL-3.0-or-later.
 
