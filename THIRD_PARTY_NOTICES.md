@@ -1,3 +1,11 @@
+# 术曰 0.4.4 的第三方组件 · Mac 190 与 Windows Beta 19
+
+[Mac 构建 190](releases/mac-v0.4.4-rc.190.md) 和 [Windows x64 Beta 19](releases/windows-v0.4.4-beta.19.md) 继续使用下节列出的组件及许可。完整清单与许可随安装包和对应源码提供。
+
+2027-01-02 勘误。随包 `THIRD_PARTY_NOTICES.md` 页首沿用了旧清单的 Mac build 177 和 Windows Beta 8 字样。本次发布对应 Mac 构建 190 和 Windows Beta 19，组件版本与许可条款不变。
+
+The heading in the bundled notices still refers to Mac build 177 and Windows Beta 8. The same notices apply to Mac build 190 and Windows Beta 19.
+
 # 术曰 0.4.4 的第三方组件 · Mac 180 与 Windows Beta 11
 
 [Mac 构建 180](releases/mac-v0.4.4-rc.180.md)和 [Windows x64 Beta 11](releases/windows-v0.4.4-beta.11.md) 使用下列 0.4.4 组件。各自的对应源码附完整许可、依赖版本和构建脚本。
