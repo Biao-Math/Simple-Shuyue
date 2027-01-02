@@ -95,6 +95,8 @@ These steps apply to x64 PCs running Windows 10 or 11. Download the installer en
 
 On first use the app may need about 23 MB for Pandoc and TikZJax. Preview a local lesson, then try it again offline. A webpage or streaming video in a lesson still uses its original service. For a local demonstration, open **Help → The Alexander Horned Sphere**.
 
+Starting with Windows Beta 12, the app starts WebView2 while it verifies local components. The window shows which step is pending. After startup, open `%LOCALAPPDATA%\Simple Shuyue\startup.log` to check cumulative milliseconds for the most recent run. `local-service` and `WebView2` overlap. Read `editor-ready` for the total up to editor initialization.
+
 #### Check for updates
 
 1. Press **Ctrl+,**, select **Software updates** and click **Check for updates**. Review the version and release notes.
@@ -152,11 +154,16 @@ On Mac, **File → Show Current File in Finder** selects the QMD being edited, e
 
 To locate a different item, right-click the file in Explorer and choose **Show in Finder**. Choose **Open in Finder** on a folder to browse it or on a blank area to browse the workspace root. These actions leave unsaved changes and the active document in place.
 
-#### Preview images and local HTML
+#### Preview files in Explorer
 
-Double-click an `.html` or `.htm` file or select it and press Space or Enter. Static preview accepts UTF-8 files up to 2 MB. Scripts, navigation and external resources are disabled. Content drawn by scripts may appear blank. Press Space or Esc to return to Explorer. To insert a trusted interactive page, drag the file to an [insertion line on the canvas](#part-5).
+Select a file in Explorer and press Space, or right-click it and choose **Preview**. Press Space or Esc to return to the tree. Your open document and unsaved changes stay in place. Double-click or press Enter to preview other files or open a QMD for editing. Press Space on the current QMD to read the unsaved draft.
 
-Double-click a picture, or select it and press Space or Enter. Space or Esc closes the preview and returns focus to Explorer. Previewing leaves the slide unchanged. Supported formats include PNG, JPEG, GIF, WebP and SVG up to 16 MB.
+- **Slides and web pages**　Open an `.html` or `.htm` file up to 32 MB. Use the left and right arrows to page through Shuyue and Reveal.js slides with all steps visible. Choose **View source** to inspect the original. Keep the presentation folder together so preview can find images and CSS in the same folder or its subfolders.
+- **Text**　Read the source of TXT, Markdown, QMD, CSV, LaTeX, CSS, JSON, YAML and similar files up to 8 MB on disk. Supported encodings include UTF-8, UTF-16 with a byte order mark and common GBK Chinese text. Scroll to read longer files. Use the bottom arrows when the preview is split into sections.
+- **PDF and office documents**　Files can be up to 32 MB. Turn PDF pages and click a page to zoom in or out. Word, PowerPoint, Excel and OpenDocument previews show up to 120 KiB of extracted text. Images, complex layouts and some tables may be missing.
+- **Pictures**　Preview PNG, JPEG, GIF, WebP and SVG images up to 16 MB. Previewing a file does not insert it into a slide or send it to the assistant.
+
+Static HTML preview typesets common equations locally and disables lesson scripts and external requests. If the page has no static content, you can read its source. Open the original QMD and rehearse to check all equations, animation and interactions. Drag trusted local HTML to an [insertion line](#part-5) to insert a widget.
 
 #### Manage files and their references
 
@@ -435,6 +442,8 @@ Press Enter or Shift+Enter to review occurrences. Expand the replacement field, 
 
 Use **Insert → Table**. Fill the header and the rows below it. Tab goes to the next cell and Enter moves down a row. Click a cell to add a row below or a column to its right. You can delete the current data row or column while leaving at least one of each. The header stays in place. Alignment affects the whole column, including its header. Click **Done** when finished.
 
+Once the page has rendered, regular pipe tables use the rendered column widths, alignment, row fills and borders. A selected cell shows an editing outline. Finish editing to check wrapping. Compare merged cells, HTML tables and complex CSS in the presentation.
+
 <a name="part-2-4"></a>
 
 ### Work in two columns
@@ -442,6 +451,8 @@ Use **Insert → Table**. Fill the header and the rows below it. Tab goes to the
 Select the edges of one or more blocks, then choose **Insert → Columns**. The blocks move into the left column. Drag material to the right one or use the plus there to add text.
 
 With a text cursor instead, **Columns** opens a dialog for new content. Replace both examples with QMD and enter the left width. A value of `40` gives the right column 60%. Click **Insert** and edit either side on the canvas.
+
+For a picture beside text, keep the nested blocks and the linked stylesheet together. A picture such as `![Map](assets/map.jpg){height=132px}` keeps its height when you edit only the caption. Check the caption below the picture and the text beside it after rendering. Step numbers and resize handles appear only in the editor.
 
 <a name="part-2-5"></a>
 
@@ -873,11 +884,11 @@ Refresh layout and numbering for the whole lesson below the canvas. If measureme
 
 Open the assistant from **View**. It can help draft slides, edit math, check layout and build interactive examples. When you attach the lesson it can read the current QMD, including unsaved edits, speaker notes, comments and hidden slides. A short document can accompany the message. Longer ones can be read in parts. An agent running on this computer may still send content to a remote model. For an attachments-only request, leave the document out. Earlier messages remain in an existing conversation.
 
-The Windows 0.4.4 Beta 11 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
+The Windows 0.4.4 Beta 19 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
 
 Choose **Test** and verify the executable path. The program runs as your Windows user. Yes shares the local sign-in file, No starts with a fresh profile and Cancel stops the launch. Reuse requires an `auth.json` on the same volume. OpenCode may store several providers in this file. If needed, run `codex login` or `opencode auth login` first. Testing sends no lesson. A green dot confirms a local session only. Check the model and send `hello` by itself to verify a response.
 
-Beta 3 only supports running local services. **Add local service…** still accepts an endpoint such as `http://127.0.0.1:1234/v1` or a local ACP WebSocket. Use a trusted service with file and terminal tools disabled. Review each Windows edit before applying it. Use Win+H for dictation.
+Beta 3 only supports running local services. **Add local service…** still accepts an endpoint such as `http://127.0.0.1:1234/v1` or a local ACP WebSocket. Use a trusted service with file and terminal tools disabled. Review each Windows edit before applying it.
 
 <details>
 <summary>Connect a local agent on Mac</summary>
@@ -913,6 +924,10 @@ Directly referenced local files can be read as needed. Built-in material is read
 
 On Mac, use ⌘V to paste a file or screenshot. On Windows, use Ctrl+V to paste a screenshot. Check the attachments before sending. Pasted plain text goes into the message. On Mac, click the microphone and grant access when prompted. Click again to finish a recording of up to 55 seconds. Review the locally transcribed symbols and names before sending.
 
+On Windows 0.4.4 Beta 19, click the microphone beside Send to dictate locally. The input box shows when it detects audio and how many phrases it recognizes. Click again or wait for the 60-second limit to insert the text into the draft. You can dictate the next message during a reply. Review it before sending manually. Click × beside the dictation status or switch chats to cancel and keep your original draft.
+
+If no audio is detected, check the default Windows input device, volume and microphone access for desktop apps. If audio is detected without text, check the interface language and speech pack. The Chinese interface uses a Chinese recognizer and the English interface uses an English one. When online, you can also click in the message box and press Win+H for Windows voice typing.
+
 Use the paperclip to choose a file. On Mac you can also drag files into the conversation. On Windows, use the file picker. Shuyue checks content regardless of the filename extension. It reads PDF, Word, PowerPoint, Excel, OpenDocument and plain text. Click the filename to review the outgoing material, especially tables, equations, hidden slides and legacy Office documents. Extracted text may lose reading order or layout. Unlock encrypted documents first.
 
 Attach a scanned PDF directly. No OCR is required. Auto keeps extractable text and sends pages without a text layer and detected scans as images. For diagrams or an unreliable text layer, choose Page images. Text only can omit pages. To choose pages, enter 3 or 2-4. The preview updates automatically. Check the page numbers and content before sending. An attachment-only message leaves out the open draft. Both the client and the model need image support. Accuracy on handwriting, equations and small print depends on the model. Shuyue keeps the current model. If it explicitly excludes images, choose one that accepts them in the model menu below the message.
@@ -937,17 +952,19 @@ While a reply is arriving you can write the next message, change attachments or 
 
 The shield menu lets you keep direct draft editing, request approval before each change or approve work within the checked project. Project approval covers already read, unchanged project text and lesson styles for that connection. It expires on disconnect or a change of document. Components, executable content and external files receive separate checks. The Mac assistant does not offer unrestricted shell commands.
 
-**Look up information on Mac**
+**Look up information and preview images**
 
-Desktop 0.4.4 prereleases (Mac 180 and Windows Beta 11) ask the selected Agent to use its own tools for pictures and sources. Some connections return links only. Review each one-time request. The canvas recognizes inline classes and selected lesson colors. Check the final layout in rehearsal. Help → Send Feedback keeps unsent drafts locally. No production inbox is configured.
+From Mac 180 and Windows Beta 11, the selected Agent uses its own tools to find pictures and sources. Some connections return links only. Review each one-time request. The canvas recognizes inline classes and selected lesson colors. Check the final layout in rehearsal.
+
+On Mac 190 and Windows Beta 19, try “Find two photos of the Fish Mouth Levee in Dujiangyan. Show me the images and sources before editing.” When the selected Agent returns supported direct image links, check the host. **Preview image** fetches one picture. **Use this image** appends a request to your draft. Review it before sending. If you only get a web page, ask the Agent to verify a direct link.
+
+When a direct OpenCode connection on Mac requests permission, check the tool and destination before choosing **Allow once** or **Deny**. After a refusal, you can continue in the same chat.
 
 Ask the assistant to place a direct image link in a separate paragraph. After you approve the edit, Shuyue imports supported images into the lesson’s assets folder. Save the lesson for offline viewing. In existing drafts, click “Import image into lesson” on the canvas. Use direct HTTPS images up to 16 MiB from supported hosts such as Wikimedia Commons that allow cross-origin downloads. For web pages, redirects or failed imports, insert a local file.
 
-On Windows, click the microphone to dictate locally, then click again to stop (60 seconds maximum). The interface language selects an installed Chinese or English recognizer. Review the text and send manually. Install the corresponding speech pack or use Win+H if unavailable.
-
 For the legacy Mac search service, check the query and service. On approval the app sends the displayed words to Exa. The model receives titles, URLs and excerpts from up to five results. Click a source to open it. Declining sends no query. Each search requires its own approval. The service can rate-limit requests. Ask separately to apply a finding to the draft.
 
-For pictures, Openverse excludes Wikimedia Commons. With a Chinese query you can pick the Chinese wording, an English alternative or Pexels in Chinese. Enter a Pexels API key only in the dedicated secure input. A request uses only the displayed query and source. For a direct image, use an eligible public HTTPS URL without credentials.
+If you explicitly request the legacy Mac image catalog, Openverse excludes Wikimedia Commons. With a Chinese query you can pick the Chinese wording, an English alternative or Pexels in Chinese. Enter a Pexels API key only in the dedicated secure input. A request uses only the displayed query and source. For a direct image, use an eligible public HTTPS URL without credentials.
 
 East China Normal University logos have a dedicated university source. Check the site before approving a lookup. For other institutions use the logo webpage search. Web search returns sources and excerpts without downloading a logo.
 
@@ -977,7 +994,7 @@ For a 3D example, request a Menger sponge with rotation, zoom and iterations 0 t
 
 Pairing is experimental. Both signed-in clients were tested on Mac. Windows tests covered local exchanges and edit review with a test client. Signed-in Windows sessions remain unverified.
 
-On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 180 or Windows Beta 11, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
+On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 190 or Windows Beta 19, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
 
 Send a question or attachments in Shuyue. After each send, click Task prompt, copy it to the same work chat and send it there. The client retrieves this material with shuyue_receive and returns one answer with shuyue_reply. Read the answer in Shuyue. Review changes before approving them. You can undo them afterwards.
 
@@ -1025,6 +1042,22 @@ Save the draft under a new name. Reopen the original on disk and compare the two
 
 Conversations are local to a document's folder and filename. Open the original and check the clock icon in the assistant. A renamed, moved or separately saved copy has its own history. Exported packages omit chats.
 
+<a name="faq-7"></a>
+
+### How do I send feedback to the Shuyue team?
+
+On Mac or Windows, choose **Help → Send Feedback**. Describe your problem or suggestion. No sign-in is required. Leave contact details only if you would like a reply. The note at the top reads “Please avoid sharing private or sensitive information.” Redact personal details in pictures first. Shuyue does not automatically include lessons, paths, logs or assistant conversations.
+
+**Attach and preview images.** Starting with Mac build 190 and Windows Beta 19, you can add up to 9 images per response, up to 16 MB each. Choose **Paste Screenshot** or press **⌘V** on Mac or **Ctrl+V** on Windows. Paste again to add more. Use **Choose File** to select several PNG or JPEG files together. Click a thumbnail inside the problem box to enlarge it. Use the previous and next buttons to move between images and press Esc to close. Click × on a thumbnail to remove the image. The original file stays in place.
+
+**Save on this device.** Choose **Save** next to **Submit**. “Saved on this device” confirms that your text, contact details and image copies were saved together. Reopen the window to continue offline. Save again to keep later changes. Confirming **Clear Draft** removes the saved copy and the current contents. Text drafts from Mac build 189 and Windows Beta 18 still open.
+
+**Submit.** Choose **Submit**. If you included images, choose **Upload to Form** on Mac or confirm the upload on Windows. Check the text and image count on the online form. Choose **Back to Edit** to make changes. When ready, choose **Submit** on the form and wait for confirmation from Feishu. Saved drafts remain on this device. Pasting, selecting, previewing and saving images keep them local.
+
+If the connection is unreliable, save first. If the screenshot field is unavailable, the images stay on this device. Retry later or remove the images to send only text. **Open in Browser** opens a separate blank form. In the older **Local Draft** dialog, **Copy feedback and return** copies only the problem. Copy contact details separately.
+
+Starting with Mac build 185 and Windows Beta 15, the form and **Open in Browser** follow the interface language in Shuyue settings. Each language has its own draft. Switch back to continue in the previous language. The native Windows Beta 19 window and delivery still need verification on Windows.
+
 <a name="part-7"></a>
 
 ## Keyboard shortcuts
@@ -1035,8 +1068,9 @@ In the Windows menu bar, focus View and press ↓ to select Assistant, then pres
 | --- | --- | --- |
 | New file / open file | ⌘N / ⌘O | Ctrl+N / Ctrl+O |
 | Open a selected lesson in Explorer | Return | Enter |
-| Preview a selected picture | Space or Return | Space or Enter |
-| Close picture preview | Space or Esc | Space or Esc |
+| Preview a selected file | Space | Space |
+| Turn a page in an HTML deck or PDF | ← or → | ← or → |
+| Close file preview | Space or Esc | Space or Esc |
 | Delete a selected block | Backspace or Delete | Backspace or Delete |
 | Save / Save As | ⌘S / ⇧⌘S | Ctrl+S / Ctrl+Shift+S |
 | Export | ⌘E | Ctrl+E |
