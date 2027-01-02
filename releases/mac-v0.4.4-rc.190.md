@@ -2,6 +2,10 @@
 
 [下载 Mac 安装镜像 / Mac disk image](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/Simple-Shuyue-0.4.4-build190-Apple-Silicon.dmg) · [完整对应源码 ZIP / Corresponding source](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/Shuyue-Mac-0.4.4-build190-source.zip) · [AI 技能和示例 / AI skill and examples](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/shuyue-qmd-Mac-0.4.4-build190.zip) · [SHA256SUMS](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/SHA256SUMS) · [签名更新清单 / Signed update feed](https://github.com/Biao-Math/Simple-Shuyue/releases/download/mac-v0.4.4-rc.190/Simple-Shuyue-Mac-appcast.xml)
 
+**2027-01-02 更正**　Mac 构建 190 的累计更新说明提及 Windows Beta 19。该构建未开放下载，Windows 试用版为 Beta 20。Mac 安装包和更新签名保持不变。
+
+**Correction, 2 January 2027.** The cumulative notes in Mac build 190 mention Windows Beta 19, which was never offered for download. The Windows preview is Beta 20. The Mac installer and update signatures are unchanged.
+
 适用于 **Apple 芯片 Mac，macOS 15 或更高版本**。应用使用本地临时签名，未经 Developer ID 签名和 Apple 公证，macOS 可能阻止打开。请先核对来源和校验值，保留系统安全保护。
 
 **这一版的变化**

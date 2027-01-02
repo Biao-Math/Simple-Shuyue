@@ -884,7 +884,7 @@ Refresh layout and numbering for the whole lesson below the canvas. If measureme
 
 Open the assistant from **View**. It can help draft slides, edit math, check layout and build interactive examples. When you attach the lesson it can read the current QMD, including unsaved edits, speaker notes, comments and hidden slides. A short document can accompany the message. Longer ones can be read in parts. An agent running on this computer may still send content to a remote model. For an attachments-only request, leave the document out. Earlier messages remain in an existing conversation.
 
-The Windows 0.4.4 Beta 19 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
+The Windows 0.4.4 Beta 20 prerelease lists Codex and OpenCode under **View → Assistant → Agent settings**. Install the CLI separately. If detection fails, use **Choose path…** to select a trusted `codex.exe` or `opencode.exe`, or scan again.
 
 Choose **Test** and verify the executable path. The program runs as your Windows user. Yes shares the local sign-in file, No starts with a fresh profile and Cancel stops the launch. Reuse requires an `auth.json` on the same volume. OpenCode may store several providers in this file. If needed, run `codex login` or `opencode auth login` first. Testing sends no lesson. A green dot confirms a local session only. Check the model and send `hello` by itself to verify a response.
 
@@ -924,7 +924,7 @@ Directly referenced local files can be read as needed. Built-in material is read
 
 On Mac, use ⌘V to paste a file or screenshot. On Windows, use Ctrl+V to paste a screenshot. Check the attachments before sending. Pasted plain text goes into the message. On Mac, click the microphone and grant access when prompted. Click again to finish a recording of up to 55 seconds. Review the locally transcribed symbols and names before sending.
 
-On Windows 0.4.4 Beta 19, click the microphone beside Send to dictate locally. The input box shows when it detects audio and how many phrases it recognizes. Click again or wait for the 60-second limit to insert the text into the draft. You can dictate the next message during a reply. Review it before sending manually. Click × beside the dictation status or switch chats to cancel and keep your original draft.
+On Windows 0.4.4 Beta 20, click the microphone beside Send to dictate locally. The input box shows when it detects audio and how many phrases it recognizes. Click again or wait for the 60-second limit to insert the text into the draft. You can dictate the next message during a reply. Review it before sending manually. Click × beside the dictation status or switch chats to cancel and keep your original draft.
 
 If no audio is detected, check the default Windows input device, volume and microphone access for desktop apps. If audio is detected without text, check the interface language and speech pack. The Chinese interface uses a Chinese recognizer and the English interface uses an English one. When online, you can also click in the message box and press Win+H for Windows voice typing.
 
@@ -956,7 +956,7 @@ The shield menu lets you keep direct draft editing, request approval before each
 
 From Mac 180 and Windows Beta 11, the selected Agent uses its own tools to find pictures and sources. Some connections return links only. Review each one-time request. The canvas recognizes inline classes and selected lesson colors. Check the final layout in rehearsal.
 
-On Mac 190 and Windows Beta 19, try “Find two photos of the Fish Mouth Levee in Dujiangyan. Show me the images and sources before editing.” When the selected Agent returns supported direct image links, check the host. **Preview image** fetches one picture. **Use this image** appends a request to your draft. Review it before sending. If you only get a web page, ask the Agent to verify a direct link.
+On Mac 190 and Windows Beta 20, try “Find two photos of the Fish Mouth Levee in Dujiangyan. Show me the images and sources before editing.” When the selected Agent returns supported direct image links, check the host. **Preview image** fetches one picture. **Use this image** appends a request to your draft. Review it before sending. If you only get a web page, ask the Agent to verify a direct link.
 
 When a direct OpenCode connection on Mac requests permission, check the tool and destination before choosing **Allow once** or **Deny**. After a refusal, you can continue in the same chat.
 
@@ -994,7 +994,7 @@ For a 3D example, request a Menger sponge with rotation, zoom and iterations 0 t
 
 Pairing is experimental. Both signed-in clients were tested on Mac. Windows tests covered local exchanges and edit review with a test client. Signed-in Windows sessions remain unverified.
 
-On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 190 or Windows Beta 19, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
+On the same computer, sign in to WorkBuddy or Kimi Work and open a work chat. In Shuyue for Mac 190 or Windows Beta 20, choose the client in Assistant → Agent settings. Click Pair and confirm. Within five minutes, copy the pairing prompt into the work chat and send it. This first call shares no draft. Return to your lesson when Shuyue shows Connected.
 
 Send a question or attachments in Shuyue. After each send, click Task prompt, copy it to the same work chat and send it there. The client retrieves this material with shuyue_receive and returns one answer with shuyue_reply. Read the answer in Shuyue. Review changes before approving them. You can undo them afterwards.
 
@@ -1048,7 +1048,7 @@ Conversations are local to a document's folder and filename. Open the original a
 
 On Mac or Windows, choose **Help → Send Feedback**. Describe your problem or suggestion. No sign-in is required. Leave contact details only if you would like a reply. The note at the top reads “Please avoid sharing private or sensitive information.” Redact personal details in pictures first. Shuyue does not automatically include lessons, paths, logs or assistant conversations.
 
-**Attach and preview images.** Starting with Mac build 190 and Windows Beta 19, you can add up to 9 images per response, up to 16 MB each. Choose **Paste Screenshot** or press **⌘V** on Mac or **Ctrl+V** on Windows. Paste again to add more. Use **Choose File** to select several PNG or JPEG files together. Click a thumbnail inside the problem box to enlarge it. Use the previous and next buttons to move between images and press Esc to close. Click × on a thumbnail to remove the image. The original file stays in place.
+**Attach and preview images.** Starting with Mac build 190 and Windows Beta 20, you can add up to 9 images per response, up to 16 MB each. Choose **Paste Screenshot** or press **⌘V** on Mac or **Ctrl+V** on Windows. Paste again to add more. Use **Choose File** to select several PNG or JPEG files together. Click a thumbnail inside the problem box to enlarge it. Use the previous and next buttons to move between images and press Esc to close. Click × on a thumbnail to remove the image. The original file stays in place.
 
 **Save on this device.** Choose **Save** next to **Submit**. “Saved on this device” confirms that your text, contact details and image copies were saved together. Reopen the window to continue offline. Save again to keep later changes. Confirming **Clear Draft** removes the saved copy and the current contents. Text drafts from Mac build 189 and Windows Beta 18 still open.
 
@@ -1056,7 +1056,7 @@ On Mac or Windows, choose **Help → Send Feedback**. Describe your problem or s
 
 If the connection is unreliable, save first. If the screenshot field is unavailable, the images stay on this device. Retry later or remove the images to send only text. **Open in Browser** opens a separate blank form. In the older **Local Draft** dialog, **Copy feedback and return** copies only the problem. Copy contact details separately.
 
-Starting with Mac build 185 and Windows Beta 15, the form and **Open in Browser** follow the interface language in Shuyue settings. Each language has its own draft. Switch back to continue in the previous language. The native Windows Beta 19 window and delivery still need verification on Windows.
+Starting with Mac build 185 and Windows Beta 15, the form and **Open in Browser** follow the interface language in Shuyue settings. Each language has its own draft. Switch back to continue in the previous language. The native Windows Beta 20 window and delivery still need verification on Windows.
 
 <a name="part-7"></a>
 
